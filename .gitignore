@@ -21,7 +21,7 @@ data/raw/*
 .local_cp2/
 data/processed/
 
-# Numai livrabilele CP2/CP3; rezultatele de lucru rămân locale.
+# Numai livrabilele CP2–CP4; rezultatele de lucru rămân locale.
 outputs/*
 !outputs/CP2/
 outputs/CP2/*
@@ -60,3 +60,24 @@ outputs/CP3/grafice/*
 !outputs/CP3/grafice/comparatie_PCA_UMAP.png
 !outputs/CP3/grafice/stabilitate.png
 !outputs/CP3/grafice/relatii_surse.png
+
+!outputs/CP4/
+outputs/CP4/*
+!outputs/CP4/tabel_principal.csv
+!outputs/CP4/comparatii_ablatii.csv
+!outputs/CP4/sensibilitate_k.csv
+!outputs/CP4/bootstrap_detaliat.csv
+!outputs/CP4/seeduri_detaliat.csv
+!outputs/CP4/rezumat_stabilitate.csv
+!outputs/CP4/observatii_clustere_anomalii.csv
+!outputs/CP4/profiluri_clustere.csv
+!outputs/CP4/structura_centrala.csv
+!outputs/CP4/diagnostic_anomalii.csv
+!outputs/CP4/clustere_anomalii_test.png
+!outputs/CP4/comparatie_sursa_fuziune.png
+!outputs/CP4/stabilitate_CP4.png
+!outputs/CP4/configuratie_CP4.json
+!outputs/CP4/proiectii_MODIS_NOAA.npz
+!outputs/CP4/replicari_CP4.npz
+!outputs/CP4/manifest_CP4.json
+!outputs/CP4/validare_CP4.json

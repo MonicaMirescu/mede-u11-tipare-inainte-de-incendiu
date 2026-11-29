@@ -2,7 +2,7 @@
 
 [Repository public](https://github.com/MonicaMirescu/mede-u11-tipare-inainte-de-incendiu/tree/main)
 
-Analiza combină meteorologia locală, observații satelitare și indici de circulație atmosferică pentru regiunea Bejís–Villanueva de Viver, Castellón, Spania, în perioada **01.01.2020–31.12.2024**. README centralizează documentația proiectului, de la definirea problemei și surselor până la alinierea datelor și compararea reprezentărilor PCA/UMAP.
+Analiza combină meteorologia locală, observații satelitare și indici de circulație atmosferică pentru regiunea Bejís–Villanueva de Viver, Castellón, Spania, în perioada **01.01.2020–31.12.2024**. README centralizează documentația CP0–CP4: problema, proveniența, alinierea datelor, compararea reprezentărilor PCA/UMAP, grupările și anomaliile.
 
 ## Cuprins
 
@@ -13,6 +13,7 @@ Analiza combină meteorologia locală, observații satelitare și indici de circ
 5. [Metodologia CP3](#cp3)
 6. [Protocolul experimental CP3](#protocol)
 7. [Rezultate principale](#rezultate)
+   - [CP4: grupări, anomalii și stabilitate](#cp4)
 8. [Limitări metodologice](#limite)
 9. [Structura repository-ului](#structura)
 10. [Instalare, reproducere și validare](#reproducere)
@@ -20,9 +21,9 @@ Analiza combină meteorologia locală, observații satelitare și indici de circ
 <a id="proiect"></a>
 ## 1. Proiectul și întrebarea de cercetare
 
-**Ce tipare meteorologice și satelitare apar în zilele care preced incendiile într-o regiune?** CP0 definește problema și sursele, CP1 pregătește și verifică datele, CP2 le aliniază și descrie statistic, iar CP3 compară o reprezentare liniară PCA cu alternativa neliniară UMAP.
+**Ce tipare meteorologice și satelitare apar în zilele care preced incendiile într-o regiune?** CP0 definește problema și sursele, CP1 pregătește și verifică datele, CP2 le aliniază și descrie statistic, CP3 compară PCA cu UMAP, iar CP4 investighează grupările, anomaliile și stabilitatea lor.
 
-Rezultatele CP3 descriu fidelitatea reprezentării datelor. Nu constituie încă o demonstrație a unor tipare specifice pre-incendiu: VIIRS este păstrat separat, fără selecția zilelor sau antrenarea modelelor după incendii. Nu sunt implementate clasificare, clustering sau modele predictive.
+Rezultatele CP3 descriu fidelitatea reprezentării datelor; CP4 descrie regimuri și observații atipice. Acestea nu demonstrează tipare specifice pre-incendiu: VIIRS rămâne separat, fără selecția zilelor sau antrenarea modelelor după incendii. Nu sunt implementate clasificare sau modele predictive, iar clusterele nu reprezintă categorii de risc de incendiu.
 
 <a id="unitate"></a>
 ## 2. Unitatea de analiză
@@ -214,6 +215,49 @@ Suprapunerea medie a vecinătăților UMAP între seed-uri pe test variază înt
 
 Harta ERA5–NOAA are 18 corelații Spearman pe toate zilele valide comune fiecărei perechi, fără filtrarea la calendarul experimental: fiecare pereche are n=1826. Cea mai mare valoare absolută este temperatura medie–NAO, **ρ=−0,1761**; urmează punctul de rouă–NAO (−0,1595) și temperatura maximă–NAO (−0,1466). Nu se ajustează sezonalitatea și nu se raportează p-value bazate pe independența zilelor.
 
+<a id="cp4"></a>
+### CP4: grupări, anomalii și stabilitate
+
+Obiectivul este identificarea grupărilor și anomaliilor în spațiul redus și verificarea contribuției combinării surselor. Se reutilizează proiecțiile PCA/UMAP CP3, fără rescalarea coordonatelor reduse. Numai configurația **MODIS+NOAA**, absentă din CP3, necesită proiecții noi, salvate în CP4: StandardScaler, PCA și UMAP sunt ajustate exclusiv pe train, cu parametrii și seed-urile CP3. Cele șapte grupuri sunt ERA5, MODIS, NOAA, ERA5+MODIS, ERA5+NOAA, MODIS+NOAA și TOATE.
+
+**Protocol temporal.** Toate configurațiile folosesc aceleași **1726 zile: 1041 train, 342 validation, 343 test**, cu ferestrele și separarea temporală CP3. Nu se completează lipsuri și nu se modifică D−1. K-means folosește k-means++, `n_init=50`, `max_iter=500`, `tol=1e-4`, seed 11. Se alege k=2…6 exclusiv după maximul silhouette pe validation; sunt eligibile configurațiile cu minimum două zile în fiecare cluster train/validation. La egalități de maximum 10⁻¹² se alege k mai mic. Testul nu selectează k. Mărimile exacte, grupurile goale și singleton sunt raportate, fără un prag procentual arbitrar.
+
+Silhouette euclidian este calculat pe zile, separat pe split; o sensibilitate pe coordonate unice face vizibile repetițiile MODIS. Silhouette din geometrii diferite nu reprezintă singur un clasament al surselor. Scorul rămâne N/A dacă nu sunt între 2 și n−1 grupuri ocupate. Isolation Forest folosește 300 arbori, seed 11 și `contamination=0.05`, cu fit și prag exclusiv train. `anomaly_score=-score_samples`: un scor mai mare este mai atipic; o observație este anomală numai când `decision_function<0`. Egalitățile la prag pot produce sub 5% anomalii train; proporția test nu este fixată la 5%.
+
+**Stabilitate.** Moving-block bootstrap utilizează numai train, blocuri de **14 zile calendaristice consecutive**, cu înlocuire, 30 replicări și seed-uri 41001…41030. Blocurile nu traversează goluri; 989 blocuri eligibile acoperă toate zilele train. Numai ultimul bloc este trunchiat la 1041 observații. Aceleași extrageri sunt folosite între configurații, cu k fixat pe validation. Se reantrenează K-means, apoi se prezic aceleași zile test. Bootstrap-ul este condiționat pe proiecțiile și scaler-ele fixe; nu măsoară incertitudinea întregului pipeline.
+
+Separat, seed-urile UMAP **11, 22, 33, 44, 55** folosesc fiecare K-means ajustat pe train, cu k fixat la referința 11. ARI compară partițiile, independent de numerotarea clusterelor; coordonatele brute UMAP nu se compară între seed-uri. Sunt 70 rulări și 140 comparații între perechi. Media, SD de eșantion, mediana, P2,5/P97,5, minimul, maximul și valorile nedefinite sunt descriptive. Perechile de seed-uri nu sunt independente; percentilele bootstrap nu garantează intervale de încredere pentru o populație de zile independente.
+
+| TOATE, referință seed 11 | k | Silhouette test | Anomalii test | ARI bootstrap mediu [P2,5; P97,5] |
+|---|---:|---:|---:|---:|
+| PCA, 1 zi | 2 | 0,431 | 26/343 | 0,922 [0,768; 1,000] |
+| UMAP, 1 zi | 3 | 0,593 | 30/343 | 0,848 [0,580; 0,985] |
+| PCA, 7 zile | 2 | 0,436 | 28/343 | 0,908 [0,693; 0,988] |
+| UMAP, 7 zile | 2 | 0,540 | 22/343 | 0,986 [0,884; 1,000] |
+
+Între seed-urile UMAP, ARI mediu TOATE este **0,824**, interval observat **0,715–0,897**, la o zi, și **0,586**, interval **0,192–0,954**, la șapte zile. Stabilitatea K-means în geometria fixă și stabilitatea reprezentării sunt astfel fenomene distincte. Din 1320 replicări bootstrap, 75 au grupuri cerute goale sau singleton pe test; toate păstrează cel puțin două grupuri ocupate, deci silhouette este definit. Pentru MODIS–UMAP, șapte zile, k=6, referința are numai cinci grupuri ocupate: `[22,27,0,109,83,102]`. MODIS+NOAA–UMAP, o zi, are de asemenea cinci grupuri ocupate din șase. Aceste rezultate se păstrează în livrabil.
+
+**Comparații și dovada centrală.** [Comparațiile și ablațiile](outputs/CP4/comparatii_ablatii.csv) includ TOATE versus fiecare sursă și eliminarea succesivă a ERA5, MODIS și NOAA, PCA versus UMAP, ERA5 versus ERA5+NOAA și 1 zi versus 7 zile. Sunt raportate ARI/NMI, mărimile grupurilor, silhouette și acordul anomaliilor pe fiecare split; controalele la același k sunt descriptive pe test.
+
+| Configurație comparată cu TOATE | ARI PCA, 1 zi | ARI UMAP, 1 zi | ARI PCA, 7 zile | ARI UMAP, 7 zile |
+|---|---:|---:|---:|---:|
+| ERA5 | 0,492 | 0,390 | 0,439 | 0,340 |
+| MODIS | 0,670 | 0,164 | 0,622 | 0,123 |
+| NOAA | 0,002 | 0,033 | 0,004 | −0,013 |
+| Fără NOAA: ERA5+MODIS | 0,988 | 0,386 | 0,988 | 0,659 |
+| Fără MODIS: ERA5+NOAA | 0,512 | 0,346 | 0,447 | 0,144 |
+| Fără ERA5: MODIS+NOAA | 0,709 | 0,488 | 0,709 | 0,166 |
+
+Pentru U11, ERA5 versus ERA5+NOAA are ARI **0,950/0,955** în PCA și **0,738/0,311** în UMAP, pentru 1/7 zile. TOATE, 1 zi versus 7 zile, are ARI **0,843** în PCA și **0,218** în UMAP. [Sensibilitatea la k](outputs/CP4/sensibilitate_k.csv) conține toți cei 140 candidați. La TOATE–UMAP, șapte zile, k=3 are silhouette test mai mare decât k=2, însă k=2 rămâne selectat deoarece maximizează validation. Bootstrap-ul acoperă toate k pentru TOATE și k selectat pentru celelalte configurații.
+
+Perechile candidate sunt alese numai pe train/validation; testul verifică separarea, coeziunea, profilurile originale, anotimpurile și persistența în ambele geometrii și la toate k. Controalele detaliate sunt în [configurație](outputs/CP4/configuratie_CP4.json), iar [structura centrală](outputs/CP4/structura_centrala.csv) și [profilurile](outputs/CP4/profiluri_clustere.csv) oferă dovezile numerice. Perechea TOATE–UMAP de o zi este reunită frecvent de ERA5 (coapartenență cross-pair 84,3%), însă MODIS o separă deja în mare măsură (coapartenență 23,9%). Aceeași pereche se fragmentează intern în PCA și nu se păstrează la fel la toate k. Profilurile au diferențe termice și NDVI, însoțite de dezechilibre sezoniere; unul dintre grupuri lipsește vara. Analiza pe anotimpuri este descriptivă și nu elimină complet sezonalitatea.
+
+**Fuziunea surselor modifică structura grupărilor, dar nu am identificat dovezi suficiente că produce o structură nouă, stabilă și exclusivă combinației tuturor surselor.** Această concluzie este rezultatul comparațiilor efectuate. În PCA, eliminarea NOAA lasă o partiție aproape identică (ARI=0,988 în ambele ferestre); diferențele PCA/UMAP și variația între seed-uri nu susțin unicitatea fuziunii. Regimurile identificate nu sunt categorii de risc de incendiu.
+
+**Anomalii și limitări.** MODIS–PCA are 4,90%/5,00% anomalii train și **51,31%/60,06% test** pentru 1/7 zile. Pragurile rămân cele train. Mediana NDVI scade de la circa 0,512 în train la 0,447 în test, iar minimul test este sub minimul train. [Diagnosticul](outputs/CP4/diagnostic_anomalii.csv) păstrează distribuțiile scorurilor, NDVI/LST și repetițiile: MODIS zilnic are 135 combinații originale distincte train și 44 test. Acordul anomaliilor TOATE PCA–UMAP este redus: Jaccard 0,037/0,064. Aceste proporții indică observații atipice față de train, fără a cuantifica incendii. Rămân limitările unei singure regiuni și unui singur an test, dependența temporală, ferestrele suprapuse, suportul QA variabil și compozitele MODIS propagate. VIIRS este o sursă observațională separată.
+
+**Decizie CP5: pivot argumentat.** Continuarea urmărește descrierea regimurilor și controlul explicit al sezonalității înaintea investigării relației cu detecțiile VIIRS. O structură exclusivă tuturor surselor nu este prezentată ca rezultat demonstrat. Această direcție nu introduce aici modele predictive sau etichete de risc.
+
 <a id="limite"></a>
 ## 8. Limitări metodologice
 
@@ -238,6 +282,9 @@ run_cp2.py / cp2_analysis.py / cp2_delivery.py / cp2_figures.py
 validate_cp2.py / prepare_publication.py
 run_cp3.py / validate_cp3.py
 cp3/                             # date, NOAA, modele, metrici, figuri, inventare, validare
+run_cp4.py / validate_cp4.py       # rularea și validarea livrabilului unificat
+cp4/ / cp4_stage2/                # clustering, anomalii, stabilitate și livrare
+tests_cp4/ / tests_cp4_stage2/    # teste CP4
 tests/                           # teste CP1–CP2
 tests_cp3/                       # teste CP3 și integritate inventar
 metadata/                        # ferestre NASA și referința CSV CP2 validată
@@ -245,6 +292,7 @@ data/raw/INSTRUCTIUNI.txt         # arhivele originale se adaugă numai local
 data/CP3_NOAA/                   # 2 snapshoturi CSV și provenienta_NOAA.json
 outputs/CP2/                     # 7 CSV, 4 PNG și 3 JSON de control
 outputs/CP3/                     # 6 CSV, 4 PNG și suportul verificabil al experimentelor
+outputs/CP4/                     # 10 CSV, exact 3 PNG, 3 JSON și 2 NPZ
 ```
 
 ### Livrabile CP2
@@ -281,7 +329,7 @@ Figuri: [baseline_PCA.png](outputs/CP3/grafice/baseline_PCA.png) — EVR, loadin
 
 ### Mediu verificat
 
-Python **3.12.7**, Windows x64. `requirements_CP3.txt` fixează NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1, scikit-learn 1.5.1, UMAP 0.5.7, pynndescent 0.5.13, Numba 0.61.0, llvmlite 0.44.0, Matplotlib 3.9.2, h5py 3.11.0, threadpoolctl 3.5.0 și joblib 1.4.2. Mediul permite ambele etape. CP2 separat necesită Python 3.10+ și `requirements.txt`; identitatea imaginilor depinde și de versiunile grafice.
+Python **3.12.7**, Windows x64. `requirements_CP3.txt` fixează NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1, scikit-learn 1.5.1, UMAP 0.5.7, pynndescent 0.5.13, Numba 0.61.0, llvmlite 0.44.0, Matplotlib 3.9.2, h5py 3.11.0, threadpoolctl 3.5.0 și joblib 1.4.2. Mediul permite CP2–CP4. CP2 separat necesită Python 3.10+ și `requirements.txt`; identitatea imaginilor depinde și de versiunile grafice.
 
 În PowerShell, din rădăcina repository-ului:
 
@@ -350,4 +398,55 @@ O descărcare ulterioară poate conține revizii și reprezintă altă provenien
 
 Testele folosesc date sintetice. Validatorul CP2 verifică D−1, completitudinea fluxurilor, QA/ferestre/vechime, VIIRS, statisticile, corelațiile, dicționarul și cele șapte CSV față de referința validată. Validatorul CP3 recalculează independent **25578 celule săptămânale**, verifică exact cei 12 predictori CP2, protocolul temporal și scaler-ele train, reface PCA/loadings, toate cele 216 rânduri de metrici, stabilitatea și relațiile NOAA. Verifică 12 repetări la seed fix, o reajustare UMAP independentă și 18 comparații reale ale trustworthiness cu scikit-learn. Ambii controlează inventarele și hash-urile; nu pretind o nouă ingestie brută atunci când aceasta nu este executată.
 
-`prepare_publication.py --check-index` auditează selecția locală deja adăugată în Git: inventarul comun CP2/CP3, un singur README și absența fișierelor brute/temporare. Inventarul CP3 este în `proposed_github_files` din manifest. Arhivele ZIP/NetCDF, mediile Python și cache-urile nu fac parte din selecție.
+`prepare_publication.py --check-index` auditează selecția locală deja adăugată în Git: inventarul comun CP2–CP4, un singur README și absența fișierelor brute/temporare. Inventarul CP3 este în `proposed_github_files` din manifest. Arhivele ZIP/NetCDF, mediile Python și cache-urile nu fac parte din selecție.
+
+### Reproducerea și validarea CP4
+
+Sunt suficiente fișierele publicate: CP2/CP3 validate, snapshoturile NOAA, metadatele, codul și dependențele fixate. Arhivele brute și directoarele istorice de lucru nu sunt necesare pentru CP4. Pentru reproducerea **exactă, inclusiv PNG**, folosește Windows x86_64 și mediul Conda explicit [environment_CP4_win64.txt](environment_CP4_win64.txt), apoi dependențele științifice existente. Specificația fixează pachetele binare și amprentele lor; nu clonează mediul local Anaconda:
+
+```powershell
+conda create --yes --prefix .local_cp2/env4 --file environment_CP4_win64.txt
+conda run --no-capture-output --prefix .local_cp2/env4 python -m pip install -r requirements_CP3.txt
+conda run --no-capture-output --prefix .local_cp2/env4 python -X utf8 -B run_cp4.py
+conda run --no-capture-output --prefix .local_cp2/env4 python -X utf8 -B validate_cp4.py --full-replay
+```
+
+Comanda standard reconstruiește în memorie calculele inițiale, reutilizează candidații între analize, calculează ablația MODIS+NOAA, bootstrap-ul și seed-urile și produce livrabilul unificat. Pentru testele și validatorii CP1–CP4 din secțiunile de mai sus se poate folosi același prefix Conda, înlocuind executabilul `.venv` cu `conda run --no-capture-output --prefix .local_cp2/env4 python`.
+
+**De ce este necesar mediul binar.** Matplotlib 3.9.2 din Conda utilizează efectiv FreeType 2.12.1, iar wheel-ul pip al aceleiași versiuni include FreeType 2.6.1. Python 3.12.7, backend-ul Agg și fontul DejaVu Sans au fost identice, inclusiv SHA-256 al fontului; Pillow a fost 10.4.0 versus 13.0.0. Motorul de text diferit schimbă metricile literelor, antialiasing-ul și spațiul rezervat de `tight_layout`, deplasând implicit panourile. Matplotlib explică această dependență de FreeType în [documentația bibliotecilor de randare](https://matplotlib.org/3.9.0/install/dependencies.html).
+
+Diagnosticul local a măsurat 246593, 182862 și 226903 pixeli diferiți (6,095%, 3,955%, 5,608%) în cele trei PNG-uri, cu dimensiuni neschimbate. Textele/valorile/fonturile și datele primitive desenate — coordonate, culori, linii, boxploturi și matricea heatmap — au fost strict egale. După fixarea pozițiilor axelor la referință și ascunderea textului numai în copiile de diagnostic, toate cele trei imagini au avut **zero pixeli diferiți**. Diferențele nu provin din schimbarea clusterelor, anomaliilor sau metricilor. Imaginile-diferență rămân în `.local_cp2/`, excluse de la publicare.
+
+Reproducerea integrală a identificat și o diferență numerică între distribuțiile SciPy 1.13.1 pip și Conda: coordonatele PCA noi MODIS+NOAA au diferit cu maximum 2,8×10⁻¹⁵. Verificarea strictă a respins această rulare. Specificația explicită fixează de aceea și distribuțiile numerice originale NumPy/SciPy/scikit-learn/pandas, bibliotecile BLAS/LAPACK și dependențele lor. Nu se rotunjesc rezultate și nu se măresc toleranțe pentru a accepta alt mediu.
+
+Soluția păstrează verificările stricte, fără toleranță vizuală: mediul explicit fixează bibliotecile numerice și Matplotlib/FreeType/Pillow. Semnătura de randare este verificată înainte de orice scriere a livrabilelor; un mediu incompatibil este respins cu instrucțiuni de instalare. Validatorul științific rămâne separat și verifică rezultatele numerice și array-urile; integritatea celor trei PNG-uri publicate rămâne controlată strict prin SHA-256. Identitatea între alte platforme sau distribuții binare nu este presupusă.
+
+`run_cp4_stage2.py` este o intrare de compatibilitate pentru aceeași rulare unificată. Nu sunt necesare exporturi intermediare nepublicate. Cache-ul opțional din `.local_cp2/` este verificat prin semnătura datelor/codului/versiunilor și poate lipsi: în acest caz, proiecțiile noi se refac din CP3. Rularea nu recreează documente Markdown și nu efectuează operații Git de scriere.
+
+| CSV în `outputs/CP4/` | Conținut verificabil |
+|---|---|
+| [tabel_principal.csv](outputs/CP4/tabel_principal.csv) | 28 configurații: grup, fereastră, metodă, k, silhouette, mărimi, anomalii și stabilitate |
+| [comparatii_ablatii.csv](outputs/CP4/comparatii_ablatii.csv) | 168 comparații pe split, ablații, U11, PCA/UMAP, ARI/NMI și acordul anomaliilor |
+| [sensibilitate_k.csv](outputs/CP4/sensibilitate_k.csv) | 140 candidați, validation/test, eligibilitate și grupuri ocupate |
+| [bootstrap_detaliat.csv](outputs/CP4/bootstrap_detaliat.csv) | 1320 replicări, seed, ARI, silhouette, mărimi și degenerări |
+| [seeduri_detaliat.csv](outputs/CP4/seeduri_detaliat.csv) | 70 rulări și 140 perechi, cu k fixat la seed 11 |
+| [rezumat_stabilitate.csv](outputs/CP4/rezumat_stabilitate.csv) | 130 rezumate: medie, SD, mediană, percentile, extreme și valori nedefinite |
+| [observatii_clustere_anomalii.csv](outputs/CP4/observatii_clustere_anomalii.csv) | 48328 rânduri: dată/split/lună/anotimp, cluster, coordonate, distanță și scoruri/flag IF |
+| [profiluri_clustere.csv](outputs/CP4/profiluri_clustere.csv) | Profilurile celor 28 configurații, unități, n, medie/mediană/SD și contraste sezoniere ale perechilor candidate |
+| [structura_centrala.csv](outputs/CP4/structura_centrala.csv) | 72 comparații ale perechilor candidate cu sursele individuale și ablațiile |
+| [diagnostic_anomalii.csv](outputs/CP4/diagnostic_anomalii.csv) | 84 diagnostice pe configurație/split: scoruri, prag, NDVI/LST și repetiții |
+
+Figurile sunt exact [clustere_anomalii_test.png](outputs/CP4/clustere_anomalii_test.png), [comparatie_sursa_fuziune.png](outputs/CP4/comparatie_sursa_fuziune.png) și [stabilitate_CP4.png](outputs/CP4/stabilitate_CP4.png). `configuratie_CP4.json` documentează protocolul, modelele, ablația și controalele perechilor candidate; `proiectii_MODIS_NOAA.npz` și `replicari_CP4.npz` păstrează proiecțiile noi, etichetele, centroizii și indicii bootstrap, fără pickle. `manifest_CP4.json` unifică inventarul, hash-urile, versiunile și maparea cerință→fișier→rezultat numeric; `validare_CP4.json` consemnează verificările.
+
+`metadata/cp4_validated_reference.json` fixează amprentele rezultatelor științifice anterior validate. Actualizările README/inventarului și ale controalelor CP2/CP3 sunt distincte de rezultatele lor științifice, care rămân identice. Validatorul verifică toate cele 20 de tabele istorice reconstruite în memorie, toate array-urile și identitatea pe octeți a celor trei PNG-uri. `--full-replay` reface cele 1320 modele bootstrap și cele 10 proiecții UMAP noi; verifică și cele 28 modele de referință, 28 Isolation Forest și 70 modele pentru seed-uri. Identitatea exactă este verificată în mediul declarat.
+
+Testele CP4 și intrarea alternativă de validare sunt:
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests_cp4 -v
+.\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests_cp4_stage2 -v
+.\.venv\Scripts\python.exe -X utf8 -B validate_cp4_stage2.py
+.\.venv\Scripts\python.exe -X utf8 -B prepare_publication.py --check-index
+```
+
+Ultima comandă verifică selecția Git deja pregătită, fără a adăuga sau publica fișiere. Selecția CP4 este explicită în manifest; arhivele brute, cache-urile, mediile Python și rezultatele intermediare sunt excluse.

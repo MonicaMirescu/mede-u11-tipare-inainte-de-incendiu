@@ -1,4 +1,4 @@
-"""Verifică livrabilul CP2 și, opțional, selecția Git comună CP2/CP3."""
+"""Verifică livrabilul CP2 și, opțional, selecția Git comună CP2–CP4."""
 import argparse
 import json
 from pathlib import Path, PurePosixPath
@@ -46,6 +46,9 @@ def verify(root, project, check_index=False):
             from cp3.delivery import verify_manifest_inventory
             cp3_manifest = json.loads((cp3_root / "manifest_CP3.json").read_text(encoding="utf-8"))
             required = verify_manifest_inventory(cp3_manifest, cp3_root, root, project / "data/CP3_NOAA")
+        if (project/"outputs/CP4/manifest_CP4.json").is_file():
+            from cp4.delivery import verify_publication
+            required = verify_publication(project)
         forbidden = [n for n in tracked if PurePosixPath(n).suffix.lower() in {".zip", ".nc", ".pyc", ".tmp", ".temp", ".bak"}]
         if {n for n in tracked if PurePosixPath(n).suffix.lower() == ".md"} != {"README.md"}:
             raise ValueError("README.md trebuie să fie singurul fișier Markdown urmărit")

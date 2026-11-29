@@ -1,0 +1,322 @@
+{
+  "publication": "local only; no Git operations",
+  "source_sha256_lf": {
+    "cp4/__init__.py": "9c24303433e6f0d98dbc43fd63dfdc3188fde283fb111f2e621dd1bead6757fd",
+    "cp4/analysis.py": "70c3d42b0c3daf54c7b6745a86dbf648d87adaa3ae3afc0dfad8dbcb1aa5e7af",
+    "cp4/config.py": "6589dd381c61cea7406cdf47fd083a59194a7aeefe573d428b640df2575f7c99",
+    "cp4/delivery.py": "60f1681eed66866d801bbaa456b1a9a7d646d96ef6930b98dd7a2376524420b2",
+    "cp4/inputs.py": "e214cb363e71fdf6cef79318a69618004b412076f1192d6d2dffd618fff2291c",
+    "cp4/metrics.py": "59706432fa9c50d496b70e569f1161fee3ecde3a9e46bd5eec0da4b31b5b0415",
+    "cp4/profiles.py": "5254b0335cf0dd2b3611af57f3dfa6f0742c1a6d73876850b49018a1ea59606b",
+    "cp4/validation.py": "fc2d57e63499672270193be823c5dc8acbd06735da3ec38dd17e36a75e60997b",
+    "cp4_stage2/__init__.py": "720428a47a2462d801e68abd0688621895f9e81aa43a55ebcd521699159a69bf",
+    "cp4_stage2/blocks.py": "23ea19008c9bfd3daaea34a9ec2e1c9cfb8d938bc8ea9668d729855d528a4c31",
+    "cp4_stage2/comparisons.py": "9ad3a50834d00672d88fb2cf083040de2b1a0777844faa362948fc3df307b293",
+    "cp4_stage2/experiments.py": "7bab9ca03edd0dec399fc9f0a856ef7cda211b9ddc0a81fd499ee2cf5b736361",
+    "cp4_stage2/figures.py": "5d2730c74ba3e81068ac8caae85b627c5465cd7d811900d243525dbb6de3f8af",
+    "cp4_stage2/protocol.py": "eb0f1b35c91621d62e15a9c13d0526ba52c7415a5efaa66efbffa595348c7673",
+    "cp4_stage2/representation.py": "a29c2605731ff33b4e4ca7e0b82897aa19ba4dc8fd52471ca3168d28aabf4762",
+    "cp4_stage2/validation.py": "5ed3a8d235d30aa4c5ba82b0e336e95b13a781ff4ad7482093a1b0723c076144",
+    "environment_CP4_win64.txt": "619212c41eff24d19fa15b837bfb77e0f44503e143d0ead0687f25d3aff931cb",
+    "metadata/cp4_validated_reference.json": "778836a74e0561483733c0665ebd82b7a5fbda253d38722552952c454db37f16",
+    "run_cp4.py": "fa7c05508c632967e2e469a2db5c8ea16578dde3aaf127ea6cc9c273d5ed70fb",
+    "run_cp4_stage2.py": "7c24b52246427c3861045b420349edb7ecc370f39878f6060dcc8b92d0a49bba",
+    "tests_cp4/test_cp4.py": "be85f56b82661535bc467a390fc729f2c577b747959774765617b8e3f1b97279",
+    "tests_cp4/test_delivery.py": "09711f46b69739478bab726a2a4411d698bc09aebe9d06691e310332f3db5f8b",
+    "tests_cp4_stage2/test_stage2.py": "603c70e833357a33f57807fc9877be8eb943dd28780c79db67882045e99f847c",
+    "validate_cp4.py": "65ffdf082e8dd8f1539bd6097c22a7df18b4df7c2094a1f81d14c7f7edbad441",
+    "validate_cp4_stage2.py": "b87b0c73970bb6586992184c3460d9f36c0a478217b410588d014dfc3a0b4a9f"
+  },
+  "output_sha256": {
+    "tabel_principal.csv": "bb1ad615fba5872844c3c9e02b655e8aeadd555c783ccbf8d5ee7419dbb310c3",
+    "comparatii_ablatii.csv": "589c1756ad100c7d5c7683f795172c3709738cd03e8c90d4f5ee29c687601426",
+    "sensibilitate_k.csv": "391b54295b37657e0d78b581b0fe72b1d621d3511f381dd1d0885ae05cc95a61",
+    "bootstrap_detaliat.csv": "24ddfb37605913f2d07682271bdb42ef290e06d668ea2b6ed8cca9eed389efe3",
+    "seeduri_detaliat.csv": "ff51a87c598391a1d5083a36667106b3f8aa6ff43f07e46fe8fd5ef5931ada11",
+    "rezumat_stabilitate.csv": "9b47eaa6b477d117ac38c8ef888a9008a9d0fb041ad5fad32ddf5da82e99c19f",
+    "observatii_clustere_anomalii.csv": "c0a6e9db6fc829831c9939ec594cb2663fd79236db928bf9a8552def7e79503f",
+    "profiluri_clustere.csv": "9fefdf6b43c07f9a9092e5cdd82400717ed8e5736230c4ca5b0f73e9d21cb44e",
+    "structura_centrala.csv": "614970dabb4ad86cc24a6f32fff9a215ecc8c2b1dee6894ef245cd1fb2027f54",
+    "diagnostic_anomalii.csv": "4e87437f38be37c49eef49106bf19c47ffa3a5cb10e5f57595d1f3e4c863f7eb",
+    "clustere_anomalii_test.png": "33dd6097cbcfd3f586fe9b1b4e83f92733619f5d1021ca0c02added572b0f601",
+    "comparatie_sursa_fuziune.png": "2f08974183da2237ed3633bede5b44544f4bc9effd9a176d27548c3835a4d791",
+    "stabilitate_CP4.png": "98f9c531c4f5f6172e7d63adc089f4d4d61a37e15935495bfc5cca3ea7b07d24",
+    "configuratie_CP4.json": "7bad52d6ef01badf8a8f632da8b687ed88bcb1f670d2f284af5ce22371d3160b",
+    "proiectii_MODIS_NOAA.npz": "e9b3e89df3e1e7bc17f550edfe33441c0dc14497fcb519507329dd2d5e60015e",
+    "replicari_CP4.npz": "01facf18f06d2fa86faef12705b9c6bfa62e66bfa105b76ec60b1313617d17df"
+  },
+  "generated_files": [
+    "bootstrap_detaliat.csv",
+    "clustere_anomalii_test.png",
+    "comparatie_sursa_fuziune.png",
+    "comparatii_ablatii.csv",
+    "configuratie_CP4.json",
+    "diagnostic_anomalii.csv",
+    "manifest_CP4.json",
+    "observatii_clustere_anomalii.csv",
+    "profiluri_clustere.csv",
+    "proiectii_MODIS_NOAA.npz",
+    "replicari_CP4.npz",
+    "rezumat_stabilitate.csv",
+    "seeduri_detaliat.csv",
+    "sensibilitate_k.csv",
+    "stabilitate_CP4.png",
+    "structura_centrala.csv",
+    "tabel_principal.csv",
+    "validare_CP4.json"
+  ],
+  "proposed_github_files": [
+    "cp4/__init__.py",
+    "cp4/analysis.py",
+    "cp4/config.py",
+    "cp4/delivery.py",
+    "cp4/inputs.py",
+    "cp4/metrics.py",
+    "cp4/profiles.py",
+    "cp4/validation.py",
+    "cp4_stage2/__init__.py",
+    "cp4_stage2/blocks.py",
+    "cp4_stage2/comparisons.py",
+    "cp4_stage2/experiments.py",
+    "cp4_stage2/figures.py",
+    "cp4_stage2/protocol.py",
+    "cp4_stage2/representation.py",
+    "cp4_stage2/validation.py",
+    "environment_CP4_win64.txt",
+    "metadata/cp4_validated_reference.json",
+    "outputs/CP4/bootstrap_detaliat.csv",
+    "outputs/CP4/clustere_anomalii_test.png",
+    "outputs/CP4/comparatie_sursa_fuziune.png",
+    "outputs/CP4/comparatii_ablatii.csv",
+    "outputs/CP4/configuratie_CP4.json",
+    "outputs/CP4/diagnostic_anomalii.csv",
+    "outputs/CP4/manifest_CP4.json",
+    "outputs/CP4/observatii_clustere_anomalii.csv",
+    "outputs/CP4/profiluri_clustere.csv",
+    "outputs/CP4/proiectii_MODIS_NOAA.npz",
+    "outputs/CP4/replicari_CP4.npz",
+    "outputs/CP4/rezumat_stabilitate.csv",
+    "outputs/CP4/seeduri_detaliat.csv",
+    "outputs/CP4/sensibilitate_k.csv",
+    "outputs/CP4/stabilitate_CP4.png",
+    "outputs/CP4/structura_centrala.csv",
+    "outputs/CP4/tabel_principal.csv",
+    "outputs/CP4/validare_CP4.json",
+    "run_cp4.py",
+    "run_cp4_stage2.py",
+    "tests_cp4/test_cp4.py",
+    "tests_cp4/test_delivery.py",
+    "tests_cp4_stage2/test_stage2.py",
+    "validate_cp4.py",
+    "validate_cp4_stage2.py"
+  ],
+  "requirement_evidence": {
+    "clustering": {
+      "files": [
+        "observatii_clustere_anomalii.csv",
+        "clustere_anomalii_test.png"
+      ],
+      "result": {
+        "cases": 28,
+        "rows": 48328
+      }
+    },
+    "anomalies": {
+      "files": [
+        "observatii_clustere_anomalii.csv",
+        "diagnostic_anomalii.csv",
+        "clustere_anomalii_test.png"
+      ],
+      "result": {
+        "modis_pca_test_n": [
+          176,
+          206
+        ]
+      }
+    },
+    "silhouette": {
+      "files": [
+        "tabel_principal.csv"
+      ],
+      "result": {
+        "toate_test": [
+          0.4306896515596553,
+          0.592787433249685,
+          0.4362680462725438,
+          0.5397213562719321
+        ]
+      }
+    },
+    "bootstrap": {
+      "files": [
+        "bootstrap_detaliat.csv",
+        "rezumat_stabilitate.csv",
+        "stabilitate_CP4.png"
+      ],
+      "result": {
+        "replicates": 1320,
+        "configurations": 44,
+        "block_days": 14
+      }
+    },
+    "seeds": {
+      "files": [
+        "seeduri_detaliat.csv",
+        "rezumat_stabilitate.csv"
+      ],
+      "result": {
+        "runs": 70,
+        "pairs": 140
+      }
+    },
+    "single_vs_all": {
+      "files": [
+        "comparatii_ablatii.csv",
+        "comparatie_sursa_fuziune.png"
+      ],
+      "result": {
+        "single_sources": 3
+      }
+    },
+    "source_ablation": {
+      "files": [
+        "comparatii_ablatii.csv"
+      ],
+      "result": {
+        "removals": 3
+      }
+    },
+    "k_sensitivity": {
+      "files": [
+        "sensibilitate_k.csv"
+      ],
+      "result": {
+        "k_min": 2,
+        "k_max": 6,
+        "candidates": 140
+      }
+    },
+    "u11": {
+      "files": [
+        "comparatii_ablatii.csv"
+      ],
+      "result": {
+        "era5_noaa_test_pairs": 4,
+        "window_test_pairs": 14
+      }
+    },
+    "central_evidence": {
+      "files": [
+        "structura_centrala.csv",
+        "profiluri_clustere.csv",
+        "configuratie_CP4.json",
+        "comparatie_sursa_fuziune.png"
+      ],
+      "result": {
+        "pca_without_noaa_ari": [
+          0.9883325847033169,
+          0.9883325847033169
+        ],
+        "candidate_controls": 40
+      }
+    },
+    "cp5_decision": {
+      "files": [
+        "README.md",
+        "structura_centrala.csv"
+      ],
+      "result": {
+        "decision": "pivot",
+        "common_test_days": 343
+      }
+    }
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "umap-learn": "0.5.7",
+    "numba": "0.61.0",
+    "matplotlib": "3.9.2"
+  },
+  "protected_cp1_cp3_sha256_lf": {
+    ".gitignore": "2a41c7707dd349cad569c39a0c0089d656916687e8da1cbf8fd3b5ae982f3482",
+    "README.md": "65cfff6ae2efeefe32dbee47e9e5feb163a645e38e95c4792c516939726999c3",
+    "cp2_analysis.py": "e8688b44eddd54396e29df6514ba8599bd4f77416e2d89fb7865df16e0f8231a",
+    "cp2_delivery.py": "379a472fb01a5aba312776c722bbe578219b1098a19d5bf0dad981d69598589e",
+    "cp2_figures.py": "c2708bd1b9dfd1d682713a36606aba34bd5a07a06e5e2bf3c4d187a125735eb0",
+    "cp3/__init__.py": "dab3498fa17abe36ac08bd6d417223af55b484921b696572ae2de2af506eaed1",
+    "cp3/config.py": "094579f392834cf716a7b3edadec5781e81295b1289ed0a0d2cd5312ce940e97",
+    "cp3/data.py": "be6f33973c79d1ee16f1381215102f76a85a3d5bf2b74b40fc50080d786b4b9c",
+    "cp3/delivery.py": "1539becef49de2bbed86910c4577c5de9d86c8709408ba3a17184b35a5e9ab9e",
+    "cp3/experiment.py": "af6e3c72574b0aa8f6ca04254a538bc5a6b85b72d3fc12d154d74299818c974d",
+    "cp3/figures.py": "2ebb9047570567c14cc5302c44996f2b1f831a971bcf7533cc297dd6d8140b46",
+    "cp3/io.py": "d66a2a193ba2cb2679c0f4b3e45c0ec4b4c4e198739b4683c27bfa5356e98bc2",
+    "cp3/metrics.py": "130644c3f3c3e048d0a394b9e2ddd65bab908e8a688bf1cc12c572b2835aacf8",
+    "cp3/noaa.py": "2be75de80dce52720294157a9e4fd8a44c4c103ae0040e2f5c67074f7c5ebad7",
+    "cp3/report.py": "b16773d226c0cea1f4721d385577d59dfbd44fa2c00cf18820389b45a517a0c2",
+    "cp3/validation.py": "aeb2566da385c35947f6f34445ea2ae4165417d0efa696edb69bd17a2b0d6b3e",
+    "data/CP3_NOAA/ao_cdas_20191225_20241230.csv": "5023c426d42912688d309c7a14c2846666b44db5fdca5c8ca89e9eddb8e01c0c",
+    "data/CP3_NOAA/nao_cdas_20191225_20241230.csv": "1af6f7402e548a0773a2cd04fe83c5240c4559c415cc64c461f2f718156b2f6d",
+    "data/CP3_NOAA/provenienta_NOAA.json": "fad70b0b048368ceaeebf0f40a726d31694cb8836f8f80121e9ff10773e60ec7",
+    "data/raw/INSTRUCTIUNI.txt": "90932ea4594658441ad730afed50204a44537cae61c21e75c91d2fd509d1c4e0",
+    "metadata/cp2_validated_reference.json": "194a2677f6d08b958fbe147390586a687207513762963251d2ca36cbd344eb64",
+    "metadata/modis_composite_periods.json": "83acb1250e3639bba950b41e8221de925a5404285e519cefd975381a6a33d20c",
+    "outputs/CP2/acoperire_surse.csv": "e783a6f8d8649333ac479256987a41bdf9fdfd69c95128b52302bbf3cb116cf0",
+    "outputs/CP2/acoperire_variabile.csv": "a6625261373f4c6989a0a3cba8359119d68f6e9f32cb5f4d7f5e0fe286c9a2d0",
+    "outputs/CP2/corelatii_ERA5_MODIS.csv": "68dc5d53d40f06eb77bb47e3febc8bfd4bbfbdcf8654338f34ad04dc94633397",
+    "outputs/CP2/dictionar_variabile.csv": "db4fd171f9682bd6fa1125547762bc9b9acb08cee79adbfb71bc2d616e995109",
+    "outputs/CP2/grafice/aliniere_surse.png": "2ee7cd0541e44529a1b27c5e7521c5d9de564b7ce0c79805f1cd352e688b0c5c",
+    "outputs/CP2/grafice/corelatii_intre_surse.png": "e70cc46f922e74a79cf50a6bfebf01ce2bcdb6c5609b2ec370734b60aca9e86d",
+    "outputs/CP2/grafice/distributii_selectate.png": "2d464bd7a8879b388b37bc02cbda65392609dc9f10095c890f409e50f4003cce",
+    "outputs/CP2/grafice/preview_matrice_X.png": "44994dc12f2653a71e61457e8372eb8831f723bf62e3a62d8c8770e34bcc3022",
+    "outputs/CP2/manifest_CP2.json": "01795f9c15b65dcc5b3f236312b86a3f8621b3bca0f1a65487839de2a1e35af6",
+    "outputs/CP2/matrice_X.csv": "1792a1f777cf546676f307e6f6dea6b4c31674a970f4fc5bd999a62f3319ce78",
+    "outputs/CP2/publicatie_CP2.json": "a764668c6e2ede6f6727df6c6fc720c4dcdf701c9e319bdc38c89130869f8348",
+    "outputs/CP2/statistici_predictori.csv": "11e272d633d2227f63c30df2500211f4ee80c15f3fc7906628e155b5a97b0b0d",
+    "outputs/CP2/tabel_aliniat_complet.csv": "7b6791b61750e971c58240519d5a538bb8e5a3f462771f8bde22dfe45d7e1077",
+    "outputs/CP2/validare_CP2.json": "6931ae6528bfe7408c31f709c7e52898a0c62cd053edc103314aadf6d752e136",
+    "outputs/CP3/acoperire_CP3.csv": "3ef21a3418c6764591f51533f02c4c2cddf983680c3ff041142d85321b3782cd",
+    "outputs/CP3/experimente_CP3.json": "b0a518b8ed940ba4715dffd3d0e07021515ac528afc840eb25fbb369b01e8fb9",
+    "outputs/CP3/grafice/baseline_PCA.png": "e16a1bfec9b21726e01697592b99af00ca4923cd84280c19bed08644fb544348",
+    "outputs/CP3/grafice/comparatie_PCA_UMAP.png": "f04f1dbfb7e981fa6dbbbb022280a65d800d10b4b6c0965e5f9314e549ac6710",
+    "outputs/CP3/grafice/relatii_surse.png": "dea97e98b69ae63df8f56188c0d1797faf351af9197247f587a2ac5e830de1c5",
+    "outputs/CP3/grafice/stabilitate.png": "abc49216932f414bf89c9759fd80ca1ea5bd183d9aa9c74730cb9dd035af0ebf",
+    "outputs/CP3/manifest_CP3.json": "d0970abbda855879d62af1144471fffae6ce9bfed11840706192e99758878f2a",
+    "outputs/CP3/matrice_CP3_7zile.csv": "9bf6e85b1eaa1ea15b347758a09bcbade3b22caf91db7d85dc28e8221372587c",
+    "outputs/CP3/matrice_CP3_zilnica.csv": "73ef14f17bd0fb903c704bdae571698de41e2289fe38d276bae178fa2ca3e61a",
+    "outputs/CP3/proiectii_CP3.npz": "75636f1925bb0b3fb9e5f3c6c50dcb649b7b7a418cd4aea19b10a9b1817a5e31",
+    "outputs/CP3/relatii_ERA5_NOAA.csv": "4c80e0b83afe72669ba9a7f86503308fe8e332f49aca3f062f2875f3bd641ee9",
+    "outputs/CP3/rezultate_PCA_UMAP.csv": "e90f7744d48488ff7b3780d69dd65b41d4d40e0178a02d25dd52d6a00899d526",
+    "outputs/CP3/stabilitate_CP3.csv": "cc25e0765c12db62a86720cb5eb2f29a7b4db169d8f6ab16ea4663a758314f77",
+    "outputs/CP3/validare_CP3.json": "69fe6f5c0ed844fb997db2912d80a8794cd2eac9830925db49bb1c4f4a3dc179",
+    "pipeline_methods.py": "6c0687789e7fc00bb84dca87d4e59b985f426a3de5a684c53c6f891116dd0c90",
+    "prepare_publication.py": "8b85e47e44a9b92f4a69df2f19948b4b7f642be7fbdc6baafd976184d4ba8112",
+    "requirements.txt": "192baeca5369f95cac0fba852c4409e3a870dc6c595de7d10cb7eb0eaf02d8fa",
+    "requirements_CP3.txt": "d7d6f8a97dc367d4777162bcf8ddc73e8eb06b5aeff9d3253ef927d28712296e",
+    "run_cp2.py": "6affaa620e47c6c57e3a7b5c529bc48b2e3496663571e2864e00d47f76cf03e8",
+    "run_cp3.py": "ace7f95c25e837c35e787478228f0075630f378e1f912b9295087a4a174cf1b9",
+    "run_pipeline.py": "d35ed798a117ccd1a51091c27995e3497c1878f369f49ef738c01fc8bddc95c8",
+    "tests/test_cp2.py": "21b9f414c260219e7d6d804dc848d64bef64fec4ed3be69bfe1d39e3dc83c451",
+    "tests/test_cp2_final.py": "47b7c4284c1449e17fa217637020c3d8f0e6f7e7d6b1196e56c7b907f92173de",
+    "tests/test_pipeline.py": "47acd8ff04e95177269a52bc50bf34fdb98b8c7b08d8adcc2f5dc74cd1273194",
+    "tests_cp3/test_cp3.py": "e1cb0c21914fbca748d2a0c624f63c6d6b77898474b73945193a19f6d3c67fb5",
+    "validate_cp2.py": "987299c9e69972a8389de6f735dc52d1cb54b8e7fbafabaecbb52ec72267505b",
+    "validate_cp3.py": "7d3ed8c662c8977c7e56e0a0d36e3d690f729329dea2e26e14a497f837f46df3",
+    "validate_outputs.py": "78cb7f41597a55fbc79da4549c23ab4716583b8498ad2dcccfc826a577d55d5b"
+  },
+  "render_environment": {
+    "matplotlib": "3.9.2",
+    "freetype": "2.12.1",
+    "freetype_build": "system",
+    "pillow": "10.4.0",
+    "backend": "agg",
+    "font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "font_family": [
+      "sans-serif"
+    ],
+    "text_hinting": "force_autohint",
+    "text_antialiased": true
+  }
+}
