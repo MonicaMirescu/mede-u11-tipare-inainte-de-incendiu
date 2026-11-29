@@ -1,0 +1,2611 @@
+{
+  "reference_cp3": "c2fd6ec47e93107bca3483c455ec463f68594855",
+  "controlled_documentation_updates": [
+    "README.md",
+    ".gitignore",
+    "prepare_publication.py",
+    "outputs/CP2/manifest_CP2.json",
+    "outputs/CP2/publicatie_CP2.json",
+    "outputs/CP3/manifest_CP3.json"
+  ],
+  "cp1_cp3_inventory": [
+    ".gitignore",
+    "README.md",
+    "cp2_analysis.py",
+    "cp2_delivery.py",
+    "cp2_figures.py",
+    "cp3/__init__.py",
+    "cp3/config.py",
+    "cp3/data.py",
+    "cp3/delivery.py",
+    "cp3/experiment.py",
+    "cp3/figures.py",
+    "cp3/io.py",
+    "cp3/metrics.py",
+    "cp3/noaa.py",
+    "cp3/report.py",
+    "cp3/validation.py",
+    "data/CP3_NOAA/ao_cdas_20191225_20241230.csv",
+    "data/CP3_NOAA/nao_cdas_20191225_20241230.csv",
+    "data/CP3_NOAA/provenienta_NOAA.json",
+    "data/raw/INSTRUCTIUNI.txt",
+    "metadata/cp2_validated_reference.json",
+    "metadata/modis_composite_periods.json",
+    "outputs/CP2/acoperire_surse.csv",
+    "outputs/CP2/acoperire_variabile.csv",
+    "outputs/CP2/corelatii_ERA5_MODIS.csv",
+    "outputs/CP2/dictionar_variabile.csv",
+    "outputs/CP2/grafice/aliniere_surse.png",
+    "outputs/CP2/grafice/corelatii_intre_surse.png",
+    "outputs/CP2/grafice/distributii_selectate.png",
+    "outputs/CP2/grafice/preview_matrice_X.png",
+    "outputs/CP2/manifest_CP2.json",
+    "outputs/CP2/matrice_X.csv",
+    "outputs/CP2/publicatie_CP2.json",
+    "outputs/CP2/statistici_predictori.csv",
+    "outputs/CP2/tabel_aliniat_complet.csv",
+    "outputs/CP2/validare_CP2.json",
+    "outputs/CP3/acoperire_CP3.csv",
+    "outputs/CP3/experimente_CP3.json",
+    "outputs/CP3/grafice/baseline_PCA.png",
+    "outputs/CP3/grafice/comparatie_PCA_UMAP.png",
+    "outputs/CP3/grafice/relatii_surse.png",
+    "outputs/CP3/grafice/stabilitate.png",
+    "outputs/CP3/manifest_CP3.json",
+    "outputs/CP3/matrice_CP3_7zile.csv",
+    "outputs/CP3/matrice_CP3_zilnica.csv",
+    "outputs/CP3/proiectii_CP3.npz",
+    "outputs/CP3/relatii_ERA5_NOAA.csv",
+    "outputs/CP3/rezultate_PCA_UMAP.csv",
+    "outputs/CP3/stabilitate_CP3.csv",
+    "outputs/CP3/validare_CP3.json",
+    "pipeline_methods.py",
+    "prepare_publication.py",
+    "requirements.txt",
+    "requirements_CP3.txt",
+    "run_cp2.py",
+    "run_cp3.py",
+    "run_pipeline.py",
+    "tests/test_cp2.py",
+    "tests/test_cp2_final.py",
+    "tests/test_pipeline.py",
+    "tests_cp3/test_cp3.py",
+    "validate_cp2.py",
+    "validate_cp3.py",
+    "validate_outputs.py"
+  ],
+  "unchanged_cp1_cp3_sha256_lf": {
+    "cp2_analysis.py": "e8688b44eddd54396e29df6514ba8599bd4f77416e2d89fb7865df16e0f8231a",
+    "cp2_delivery.py": "379a472fb01a5aba312776c722bbe578219b1098a19d5bf0dad981d69598589e",
+    "cp2_figures.py": "c2708bd1b9dfd1d682713a36606aba34bd5a07a06e5e2bf3c4d187a125735eb0",
+    "cp3/__init__.py": "dab3498fa17abe36ac08bd6d417223af55b484921b696572ae2de2af506eaed1",
+    "cp3/config.py": "094579f392834cf716a7b3edadec5781e81295b1289ed0a0d2cd5312ce940e97",
+    "cp3/data.py": "be6f33973c79d1ee16f1381215102f76a85a3d5bf2b74b40fc50080d786b4b9c",
+    "cp3/delivery.py": "1539becef49de2bbed86910c4577c5de9d86c8709408ba3a17184b35a5e9ab9e",
+    "cp3/experiment.py": "af6e3c72574b0aa8f6ca04254a538bc5a6b85b72d3fc12d154d74299818c974d",
+    "cp3/figures.py": "2ebb9047570567c14cc5302c44996f2b1f831a971bcf7533cc297dd6d8140b46",
+    "cp3/io.py": "d66a2a193ba2cb2679c0f4b3e45c0ec4b4c4e198739b4683c27bfa5356e98bc2",
+    "cp3/metrics.py": "130644c3f3c3e048d0a394b9e2ddd65bab908e8a688bf1cc12c572b2835aacf8",
+    "cp3/noaa.py": "2be75de80dce52720294157a9e4fd8a44c4c103ae0040e2f5c67074f7c5ebad7",
+    "cp3/report.py": "b16773d226c0cea1f4721d385577d59dfbd44fa2c00cf18820389b45a517a0c2",
+    "cp3/validation.py": "aeb2566da385c35947f6f34445ea2ae4165417d0efa696edb69bd17a2b0d6b3e",
+    "data/CP3_NOAA/ao_cdas_20191225_20241230.csv": "5023c426d42912688d309c7a14c2846666b44db5fdca5c8ca89e9eddb8e01c0c",
+    "data/CP3_NOAA/nao_cdas_20191225_20241230.csv": "1af6f7402e548a0773a2cd04fe83c5240c4559c415cc64c461f2f718156b2f6d",
+    "data/CP3_NOAA/provenienta_NOAA.json": "fad70b0b048368ceaeebf0f40a726d31694cb8836f8f80121e9ff10773e60ec7",
+    "data/raw/INSTRUCTIUNI.txt": "90932ea4594658441ad730afed50204a44537cae61c21e75c91d2fd509d1c4e0",
+    "metadata/cp2_validated_reference.json": "194a2677f6d08b958fbe147390586a687207513762963251d2ca36cbd344eb64",
+    "metadata/modis_composite_periods.json": "83acb1250e3639bba950b41e8221de925a5404285e519cefd975381a6a33d20c",
+    "outputs/CP2/acoperire_surse.csv": "e783a6f8d8649333ac479256987a41bdf9fdfd69c95128b52302bbf3cb116cf0",
+    "outputs/CP2/acoperire_variabile.csv": "a6625261373f4c6989a0a3cba8359119d68f6e9f32cb5f4d7f5e0fe286c9a2d0",
+    "outputs/CP2/corelatii_ERA5_MODIS.csv": "68dc5d53d40f06eb77bb47e3febc8bfd4bbfbdcf8654338f34ad04dc94633397",
+    "outputs/CP2/dictionar_variabile.csv": "db4fd171f9682bd6fa1125547762bc9b9acb08cee79adbfb71bc2d616e995109",
+    "outputs/CP2/grafice/aliniere_surse.png": "2ee7cd0541e44529a1b27c5e7521c5d9de564b7ce0c79805f1cd352e688b0c5c",
+    "outputs/CP2/grafice/corelatii_intre_surse.png": "e70cc46f922e74a79cf50a6bfebf01ce2bcdb6c5609b2ec370734b60aca9e86d",
+    "outputs/CP2/grafice/distributii_selectate.png": "2d464bd7a8879b388b37bc02cbda65392609dc9f10095c890f409e50f4003cce",
+    "outputs/CP2/grafice/preview_matrice_X.png": "44994dc12f2653a71e61457e8372eb8831f723bf62e3a62d8c8770e34bcc3022",
+    "outputs/CP2/matrice_X.csv": "1792a1f777cf546676f307e6f6dea6b4c31674a970f4fc5bd999a62f3319ce78",
+    "outputs/CP2/statistici_predictori.csv": "11e272d633d2227f63c30df2500211f4ee80c15f3fc7906628e155b5a97b0b0d",
+    "outputs/CP2/tabel_aliniat_complet.csv": "7b6791b61750e971c58240519d5a538bb8e5a3f462771f8bde22dfe45d7e1077",
+    "outputs/CP2/validare_CP2.json": "6931ae6528bfe7408c31f709c7e52898a0c62cd053edc103314aadf6d752e136",
+    "outputs/CP3/acoperire_CP3.csv": "3ef21a3418c6764591f51533f02c4c2cddf983680c3ff041142d85321b3782cd",
+    "outputs/CP3/experimente_CP3.json": "b0a518b8ed940ba4715dffd3d0e07021515ac528afc840eb25fbb369b01e8fb9",
+    "outputs/CP3/grafice/baseline_PCA.png": "e16a1bfec9b21726e01697592b99af00ca4923cd84280c19bed08644fb544348",
+    "outputs/CP3/grafice/comparatie_PCA_UMAP.png": "f04f1dbfb7e981fa6dbbbb022280a65d800d10b4b6c0965e5f9314e549ac6710",
+    "outputs/CP3/grafice/relatii_surse.png": "dea97e98b69ae63df8f56188c0d1797faf351af9197247f587a2ac5e830de1c5",
+    "outputs/CP3/grafice/stabilitate.png": "abc49216932f414bf89c9759fd80ca1ea5bd183d9aa9c74730cb9dd035af0ebf",
+    "outputs/CP3/matrice_CP3_7zile.csv": "9bf6e85b1eaa1ea15b347758a09bcbade3b22caf91db7d85dc28e8221372587c",
+    "outputs/CP3/matrice_CP3_zilnica.csv": "73ef14f17bd0fb903c704bdae571698de41e2289fe38d276bae178fa2ca3e61a",
+    "outputs/CP3/proiectii_CP3.npz": "75636f1925bb0b3fb9e5f3c6c50dcb649b7b7a418cd4aea19b10a9b1817a5e31",
+    "outputs/CP3/relatii_ERA5_NOAA.csv": "4c80e0b83afe72669ba9a7f86503308fe8e332f49aca3f062f2875f3bd641ee9",
+    "outputs/CP3/rezultate_PCA_UMAP.csv": "e90f7744d48488ff7b3780d69dd65b41d4d40e0178a02d25dd52d6a00899d526",
+    "outputs/CP3/stabilitate_CP3.csv": "cc25e0765c12db62a86720cb5eb2f29a7b4db169d8f6ab16ea4663a758314f77",
+    "outputs/CP3/validare_CP3.json": "69fe6f5c0ed844fb997db2912d80a8794cd2eac9830925db49bb1c4f4a3dc179",
+    "pipeline_methods.py": "6c0687789e7fc00bb84dca87d4e59b985f426a3de5a684c53c6f891116dd0c90",
+    "requirements.txt": "192baeca5369f95cac0fba852c4409e3a870dc6c595de7d10cb7eb0eaf02d8fa",
+    "requirements_CP3.txt": "d7d6f8a97dc367d4777162bcf8ddc73e8eb06b5aeff9d3253ef927d28712296e",
+    "run_cp2.py": "6affaa620e47c6c57e3a7b5c529bc48b2e3496663571e2864e00d47f76cf03e8",
+    "run_cp3.py": "ace7f95c25e837c35e787478228f0075630f378e1f912b9295087a4a174cf1b9",
+    "run_pipeline.py": "d35ed798a117ccd1a51091c27995e3497c1878f369f49ef738c01fc8bddc95c8",
+    "tests/test_cp2.py": "21b9f414c260219e7d6d804dc848d64bef64fec4ed3be69bfe1d39e3dc83c451",
+    "tests/test_cp2_final.py": "47b7c4284c1449e17fa217637020c3d8f0e6f7e7d6b1196e56c7b907f92173de",
+    "tests/test_pipeline.py": "47acd8ff04e95177269a52bc50bf34fdb98b8c7b08d8adcc2f5dc74cd1273194",
+    "tests_cp3/test_cp3.py": "e1cb0c21914fbca748d2a0c624f63c6d6b77898474b73945193a19f6d3c67fb5",
+    "validate_cp2.py": "987299c9e69972a8389de6f735dc52d1cb54b8e7fbafabaecbb52ec72267505b",
+    "validate_cp3.py": "7d3ed8c662c8977c7e56e0a0d36e3d690f729329dea2e26e14a497f837f46df3",
+    "validate_outputs.py": "78cb7f41597a55fbc79da4549c23ab4716583b8498ad2dcccfc826a577d55d5b"
+  },
+  "stage1_csv_sha256": {
+    "apartenenta_clustere.csv": "20696d81e88a48d272fee669ca2c97bd2a0710521276abcff33c70608958aa04",
+    "comparatii_configuratii.csv": "0f05f4d564675a8ef1a720a029586d286cd0f2367aa5298e0c45568e2f504f3c",
+    "configuratii_selectate.csv": "6eeadac03c8829c09680d578a3d1f5bc3f14f08704142b5b010aa37f8504d3c3",
+    "profiluri_clustere.csv": "23b017ac7f9ab8be9fb2600ccc8c98747f7883e2b2ff2f6f52623745452c9a1b",
+    "rezumat_anomalii.csv": "b169c4814f863d6974545a2bd1b592a5a4ace8bb92ae520e698022deddf48ba0",
+    "scoruri_anomalii.csv": "38920818de6788fe7c25f94fbcb019a508d78eea64b39fbc84895b7e137ada48",
+    "sensibilitate_k.csv": "40c3a0379452a92dacbddbb9bc66f208f7b833153251bd895cebb59b82dfbc0a",
+    "sezonalitate_clustere.csv": "5fe03867bd199b311109df60b34b1ec2a70d2f6ecd1ff20e06a168d807e9b9ce"
+  },
+  "stage2_csv_sha256": {
+    "ablatii.csv": "de1a1c60301d25739df5a6f43cfd09e0a7d5b8d8049f6004e8616754b931cd1e",
+    "acord_anomalii.csv": "c579ecc7127df224d3c9f91ef826889c512cc9ddbb8d0de4b9c7b4c1b0bf2ade",
+    "bootstrap_detaliat.csv": "24ddfb37605913f2d07682271bdb42ef290e06d668ea2b6ed8cca9eed389efe3",
+    "candidati_structura.csv": "b7d1f785f7bb5a48c314000c1d077d44936b26495a50b8f26d8391a021dcbb2b",
+    "diagnostic_anomalii.csv": "4e87437f38be37c49eef49106bf19c47ffa3a5cb10e5f57595d1f3e4c863f7eb",
+    "intersectii_clustere.csv": "f334100627f3073c91a269d68dfdbb09ea089985822df03876bbbb8ba8cb53ce",
+    "profiluri_structura.csv": "e5f4cd74fc2a0f7db5dab0bb2213e503b78620aea285ff5cd9b089936d7b2efe",
+    "rezumat_stabilitate.csv": "9b47eaa6b477d117ac38c8ef888a9008a9d0fb041ad5fad32ddf5da82e99c19f",
+    "seeduri_detaliat.csv": "ff51a87c598391a1d5083a36667106b3f8aa6ff43f07e46fe8fd5ef5931ada11",
+    "sensibilitate_k.csv": "391b54295b37657e0d78b581b0fe72b1d621d3511f381dd1d0885ae05cc95a61",
+    "structura_centrala.csv": "614970dabb4ad86cc24a6f32fff9a215ecc8c2b1dee6894ef245cd1fb2027f54",
+    "tabel_principal.csv": "bb1ad615fba5872844c3c9e02b655e8aeadd555c783ccbf8d5ee7419dbb310c3"
+  },
+  "png_sha256": {
+    "clustere_anomalii_test.png": "33dd6097cbcfd3f586fe9b1b4e83f92733619f5d1021ca0c02added572b0f601",
+    "comparatie_sursa_fuziune.png": "2f08974183da2237ed3633bede5b44544f4bc9effd9a176d27548c3835a4d791",
+    "stabilitate_CP4.png": "98f9c531c4f5f6172e7d63adc089f4d4d61a37e15935495bfc5cca3ea7b07d24"
+  },
+  "stage1_audits_sha256": "beb7902034d99b63179c0a618bb025f8da6aae3bc576414f7211e03c400063c0",
+  "stage1_cases": [
+    "1zi__ERA5__PCA",
+    "1zi__ERA5__UMAP__11",
+    "1zi__MODIS__PCA",
+    "1zi__MODIS__UMAP__11",
+    "1zi__NOAA__PCA",
+    "1zi__NOAA__UMAP__11",
+    "1zi__ERA5_MODIS__PCA",
+    "1zi__ERA5_MODIS__UMAP__11",
+    "1zi__ERA5_NOAA__PCA",
+    "1zi__ERA5_NOAA__UMAP__11",
+    "1zi__TOATE__PCA",
+    "1zi__TOATE__UMAP__11",
+    "7zile__ERA5__PCA",
+    "7zile__ERA5__UMAP__11",
+    "7zile__MODIS__PCA",
+    "7zile__MODIS__UMAP__11",
+    "7zile__NOAA__PCA",
+    "7zile__NOAA__UMAP__11",
+    "7zile__ERA5_MODIS__PCA",
+    "7zile__ERA5_MODIS__UMAP__11",
+    "7zile__ERA5_NOAA__PCA",
+    "7zile__ERA5_NOAA__UMAP__11",
+    "7zile__TOATE__PCA",
+    "7zile__TOATE__UMAP__11"
+  ],
+  "projection_arrays": {
+    "dates": {
+      "sha256": "2cded202f0dab6db12f0efc890a41bdbd3e2018f024a68246d94c95831b96af6",
+      "shape": [
+        1726
+      ],
+      "dtype": "<U10"
+    },
+    "splits": {
+      "sha256": "371765035e19f42cd5c6aae5d48b883ff3347b2ba1504830f96cfe071a689506",
+      "shape": [
+        1726
+      ],
+      "dtype": "<U10"
+    },
+    "1zi__MODIS_NOAA__PCA": {
+      "sha256": "0c1f87867bd528308bc9d3e867fc4a8c3b07f70bf58ea1646db0a3cb79d5c477",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "1zi__MODIS_NOAA__UMAP__11": {
+      "sha256": "4373e941896acefe3c181d68ffaf39a1c40a1643e37bd43277a75806b0091a9d",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "1zi__MODIS_NOAA__UMAP__22": {
+      "sha256": "008aee5a8713576202b853363de5a31bcf5fa15f4bbd9384c239520a7f23415c",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "1zi__MODIS_NOAA__UMAP__33": {
+      "sha256": "83261b447a57cbafd9271ddf0301d4ed20f5173b1e7efafe68b6181f183ea188",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "1zi__MODIS_NOAA__UMAP__44": {
+      "sha256": "4062402eea4ec9e1b41491a1150cafa7dde03398b20dac782c5c8da0be018ba0",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "1zi__MODIS_NOAA__UMAP__55": {
+      "sha256": "2cfca101bcddcad9991ff04e95e82056c06dee0c767d5f0a1c8c67f3cc0333e7",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "7zile__MODIS_NOAA__PCA": {
+      "sha256": "b8c73efb5c2c2993eb4d731281ad1c4ef61259ccd16efac24c310cb88d91b12f",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "7zile__MODIS_NOAA__UMAP__11": {
+      "sha256": "aa01c8750c1c3fc3e660acb1804bffab166df4fa397e31a3835e5cb45672852f",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "7zile__MODIS_NOAA__UMAP__22": {
+      "sha256": "048535d572b35acc4984282771c75efdca58df05943c4f62a3cf59bded4ee00e",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "7zile__MODIS_NOAA__UMAP__33": {
+      "sha256": "16358350f1fb5f42dbe9248a120fbbed5ce791becce2ccdc993b0957ed6344fa",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "7zile__MODIS_NOAA__UMAP__44": {
+      "sha256": "4e7b46a5e702af76902c34e4c2a1fc764abbc199791274f31d2980a735da564b",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "7zile__MODIS_NOAA__UMAP__55": {
+      "sha256": "6c2688b36b3780ff4ec50e81505584c0a78551b9b51c9fef2661c02a32eabe3c",
+      "shape": [
+        1726,
+        2
+      ],
+      "dtype": "float32"
+    }
+  },
+  "replicate_arrays": {
+    "reference_labels__1zi__ERA5__PCA": {
+      "sha256": "a93c3dc73f8d533f2123b181475383bd228eae876d2f00a48a2fa6fbccd6dd7a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5__PCA": {
+      "sha256": "39abd2beff5cd2972bc7f0509c46e1509fd57761fb9032bb89bbe91f18133e54",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__ERA5__UMAP__11": {
+      "sha256": "f335fbdaa5e2331c7c6ddd08cdab5a969a5dbf43a9a2c14205b13615c7528a9b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5__UMAP__11": {
+      "sha256": "7377408c02bebe6abea80729b299af77d4a2e568ca48ea081e882fb6349514ab",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__MODIS__PCA": {
+      "sha256": "379257156ddc86844b15bd4626b2697a2174617adba251e538e2a1125cce750b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__MODIS__PCA": {
+      "sha256": "a286511dfd30f3e7a26e0c7ec2931cbc3ebefe7fec0ee10e153bd2957e9b1c88",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__MODIS__UMAP__11": {
+      "sha256": "bee1fdf4a8495cb754a113f8e9490903cb50f13bc224247194fe2ee261779042",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__MODIS__UMAP__11": {
+      "sha256": "14f9319a810c3483fd6ba312418857b916d2420d9a93c7925603fe00b4224eab",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__NOAA__PCA": {
+      "sha256": "6b8e265990bfa001b60d48e4d0d7c03cf89df47d94c91d5617d63b78d1da0b12",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__NOAA__PCA": {
+      "sha256": "d88a3fa73cccecc67ff9178c277256b5e0bedb04de892223255384170a57d4d0",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__NOAA__UMAP__11": {
+      "sha256": "499b751f28b383653f554b1acc1dbc079959f7729efc04c8d09992bc30617fff",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__NOAA__UMAP__11": {
+      "sha256": "82010060b41ef756efa611b468894c2304966e77f1d9d6f4c6003dfdf873a542",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__ERA5_MODIS__PCA": {
+      "sha256": "9f362a93a41c5d157772bc1d058afc3faad33460d36d3034feaa97f7f13cf18b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5_MODIS__PCA": {
+      "sha256": "6840460fafd02029c28a2951825be99f134af80076233feba2c09e659f12dbda",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__ERA5_MODIS__UMAP__11": {
+      "sha256": "6b4cb7703c24bc17a7a3336c09f991de974f79d5206b372e338c0dcf4ad074c7",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5_MODIS__UMAP__11": {
+      "sha256": "fab5805bf27e410954a0bf32dd82fc70faa4fb0e9ea1d5eb46109637ec6d21ba",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__ERA5_NOAA__PCA": {
+      "sha256": "88f25a9b65dca9196a7ada1e5f3ca3ea2930dc9a76047f8a9936b809136ab957",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5_NOAA__PCA": {
+      "sha256": "a5d6fcb89758a9945ca40041b6b7cef1bcede64eb1f353aee0168d41f3a5195a",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__ERA5_NOAA__UMAP__11": {
+      "sha256": "e69d6624232c52525242f34a8cab506b193f3dc0e434afc4d7bd19d45eb97f53",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__ERA5_NOAA__UMAP__11": {
+      "sha256": "69acf8d390ec48e118bb181dc2ca4368562846142600a49ebb6a9ad4fb4c1f3a",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__TOATE__PCA": {
+      "sha256": "cb3b36aab1f7952370248941a180d4bc24e6fee6e48c5588794d4d140332f646",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__TOATE__PCA": {
+      "sha256": "86d40e9abb830d9bff6e71c006db7bab12a1ea6de7770951e55c1a0398000e4b",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__TOATE__UMAP__11": {
+      "sha256": "c14d967485fe3d91eae48f8062c515a3cca0f9465aeb6040dd7db166c600c833",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__TOATE__UMAP__11": {
+      "sha256": "1657572dd7b69769037e0624188f62bf8cbc2d1f5e04b56d0bdae754698a278e",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__MODIS_NOAA__PCA": {
+      "sha256": "aeeb9f9823142638a1525055482a85275bb48019271b0dd19d5cee30a00ae852",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__MODIS_NOAA__PCA": {
+      "sha256": "600ea112bb5097a8c5680eba9449152cd21d0772f245da457e2e6b68ec1c1e4c",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__1zi__MODIS_NOAA__UMAP__11": {
+      "sha256": "4decbe2f658c02fe3901c26873da55f6c01a2da1b1a7d3a7f22ce6af6bf0b54a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__1zi__MODIS_NOAA__UMAP__11": {
+      "sha256": "465b930af070c36ba53fa0956b1461d659622532cfb63eaed6999e932be4e1c1",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5__PCA": {
+      "sha256": "625dda50860c58e3588233684335c849e5ad555ce420e40bc2627a0be5fe1a56",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5__PCA": {
+      "sha256": "df3f7dcbd8dbc45fd813d99b2a6810aa313109e98603f3ad2b7d3e5889158c3a",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5__UMAP__11": {
+      "sha256": "2d932d1a1cdb622dcaf64a97704e2deafc846918c718e17d85017abffa51c7b4",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5__UMAP__11": {
+      "sha256": "8214e6e509056551e7dbbd3149d9b4ca6db8ca29626390d479d67a04b22b68ef",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__MODIS__PCA": {
+      "sha256": "6813e218b4b79c9430ccf9a3c2a503e0a0bbc6caff306a506cf8dc41ef5261e9",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__MODIS__PCA": {
+      "sha256": "b00f552f0ae78827cd1794c1669ebfe36761094ceaa7a32772f9857847e883c4",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__MODIS__UMAP__11": {
+      "sha256": "9cc504d23185d7bf6033307b241e538100cc40e6c87176ffa635a8dffbf756c1",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__MODIS__UMAP__11": {
+      "sha256": "e658d4f47737aa8487ababfb5993ad64406de95826ef772bb86ef4aa1d899480",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__NOAA__PCA": {
+      "sha256": "e45ccdec3b7b74c100bf8eb9cb7a82abf6e7ca46da584ea8e075f31796016171",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__NOAA__PCA": {
+      "sha256": "b7547fc41419033bdb38806269d25cd24af2b855b6e47b65c7889ada1de357f0",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__NOAA__UMAP__11": {
+      "sha256": "0ec75397f4789ef613f2462bd61a1320622eec62dd4ff02f2aa632704e9e6c21",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__NOAA__UMAP__11": {
+      "sha256": "4abb0ea88e76d15e2f469afd493bffc843006b7b7c3897d39345d85fabfc330e",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5_MODIS__PCA": {
+      "sha256": "7ef21794ca5ba64ca261defc8d2fb5d75fb55a76b4d0328578a4f602f447e0ae",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5_MODIS__PCA": {
+      "sha256": "61ccf3c33f9171dffc38c273f0526fe30fbabe86a72573bcffcfbf21165206d2",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5_MODIS__UMAP__11": {
+      "sha256": "59a11b936c2fef221c5778d61b8b56682c22e795cbd7d9ea3125863c7df73768",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5_MODIS__UMAP__11": {
+      "sha256": "dcda11025b1fcad95edad4e1351e6fbc578de6add30112d35051a4694331c8df",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5_NOAA__PCA": {
+      "sha256": "d7f4fa47a1094ebed6efe2fec9437d16676050aa01e76326285c956ba096d5a0",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5_NOAA__PCA": {
+      "sha256": "64ec48ddb0ea3569518dff43da8860724445f2daf864dc3d435d8a082c742ffe",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__ERA5_NOAA__UMAP__11": {
+      "sha256": "23e96cc57de36560a7a8a784751d7d368a1cae49511d716acfa401e1a2e833e9",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__ERA5_NOAA__UMAP__11": {
+      "sha256": "01bdfef898a70686e7fabe04c64d83062543e466db1992d986f8f7a83b11644b",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__TOATE__PCA": {
+      "sha256": "b05d4e2c033abd54b0ed527efc7d1c3d5f8e78fa87723a678c47cdb2868806d2",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__TOATE__PCA": {
+      "sha256": "796d2099039bd68ddab07dbaec284f725bd0177c31ba5397b0f6e1fce4054030",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__TOATE__UMAP__11": {
+      "sha256": "d76cdc9a1772781975f4813263de46ea2edb96e65146cdb59e30720347471f4c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__TOATE__UMAP__11": {
+      "sha256": "6e6a7793ad669a0399eccae18ef0ca2eaebc69cf557dc842b5fc249f6769b90a",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__MODIS_NOAA__PCA": {
+      "sha256": "82ded1058960a18066d78e3edd1fa44c79479df44933af227e5a9d9b27a04b4c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__MODIS_NOAA__PCA": {
+      "sha256": "b4ac9576f63f7c7b97bbfbd76f87bb9e87f354dd80973d2e0ff30d5c1a2a19b6",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "reference_labels__7zile__MODIS_NOAA__UMAP__11": {
+      "sha256": "7e38baf846b12faead2b7c8f1c5fdba801d615e13816727d990a28faa0c4ee29",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "reference_score_samples__7zile__MODIS_NOAA__UMAP__11": {
+      "sha256": "87b3a6d7b4ace7188724df209eef662739ad89fccd4bfd5245bc4f51e2b92822",
+      "shape": [
+        1726
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_train_indices": {
+      "sha256": "9fd73396d2de6eac82fe29714be18c7b1bc98efac03a65be4576551ef7e6316f",
+      "shape": [
+        30,
+        1041
+      ],
+      "dtype": "int64"
+    },
+    "dates": {
+      "sha256": "2cded202f0dab6db12f0efc890a41bdbd3e2018f024a68246d94c95831b96af6",
+      "shape": [
+        1726
+      ],
+      "dtype": "<U10"
+    },
+    "splits": {
+      "sha256": "371765035e19f42cd5c6aae5d48b883ff3347b2ba1504830f96cfe071a689506",
+      "shape": [
+        1726
+      ],
+      "dtype": "<U10"
+    },
+    "bootstrap_labels__1zi__ERA5__PCA__k3": {
+      "sha256": "1a334effac50561b39f0ce30cd3cd793d40627707bed24315265f37b88414546",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5__PCA__k3": {
+      "sha256": "023444b3f64f9ab1aa3d790aefeff5dff546967e2340e5c22ec7982d15744fee",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__ERA5__UMAP__11__k2": {
+      "sha256": "f2a12d5e39e413f648363ea5e38ce01b02ee6f39d5e7bfb1f0438e42b5c9c7f9",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5__UMAP__11__k2": {
+      "sha256": "c4bccfac9a5954ba3fcea4932145b8e6ca4c5be1fc1d3d00f3fc93785dd05cb9",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__MODIS__PCA__k2": {
+      "sha256": "4dcd41f4de11680e1a0f966eaceffcf995c7eaa8d22b46e5d8ad40487af30cf9",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__MODIS__PCA__k2": {
+      "sha256": "d95e447d24d33186d87bd00602f33ffedafca923b50da75c1be2bd25ff869dae",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__MODIS__UMAP__11__k4": {
+      "sha256": "498351fab503f4bd928ca14846ec39b2224e6f07e387b225af113a9bc9266963",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__MODIS__UMAP__11__k4": {
+      "sha256": "23b0cdb2741b279fe32f2e855cb6a21e4dca8d37e1139de52df9a99359effbad",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__NOAA__PCA__k2": {
+      "sha256": "2458174c400d589978002a58a612efdf790671b4d5e6e6370502271efdf3ed44",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__NOAA__PCA__k2": {
+      "sha256": "51040d0630a8885f8c405545006cebb21e96517b75a0acb0d0c096658cd123a5",
+      "shape": [
+        30,
+        2,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__NOAA__UMAP__11__k2": {
+      "sha256": "b33f749df3ede3f96e296e34558cf3d269d20348413a04c32f1d02dd1aa13c85",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__NOAA__UMAP__11__k2": {
+      "sha256": "df041c64b2b0d4eb364fba268ba8fa5569e9e3e6f081fc6ec0f66770319af902",
+      "shape": [
+        30,
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__ERA5_MODIS__PCA__k2": {
+      "sha256": "fc0b9840fb57df60cf988ab2d92c2069324fa7e757eb66d529da4a574f14fee2",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5_MODIS__PCA__k2": {
+      "sha256": "b120cfc037dd0bebd1b118276492237967d62aab769ac5647406d924ec88c107",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__ERA5_MODIS__UMAP__11__k2": {
+      "sha256": "4215a42f1ab3b8607d9ed320daffcc56dc3a15ff923c034dcd7b34167ed9c226",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5_MODIS__UMAP__11__k2": {
+      "sha256": "c6bbbcfb9e9b5929e0c34fe055829c7fb6b5fc138563fa77b4dee26ac7ec451c",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__ERA5_NOAA__PCA__k3": {
+      "sha256": "9b0113356463bcd31b8908e4974d3bb9364b5bfc1221c2b41479ebb224285920",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5_NOAA__PCA__k3": {
+      "sha256": "c7bb17810db16130064046be322bcc680f0b311a5473b7e27454cd1998442884",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__ERA5_NOAA__UMAP__11__k2": {
+      "sha256": "99c353622e79893eb06697d84fd0c976b26502c930a47e48344c54e09abd40ea",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__ERA5_NOAA__UMAP__11__k2": {
+      "sha256": "e05ffb56919e5a1ff63cecb33d131624667d86c55a52e8772863e17b0e4e77ea",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__TOATE__PCA__k2": {
+      "sha256": "13cdad7f8bee63ebd01d852e277c4581a3e9101b173fc3dea4a25b457e627b0c",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__PCA__k2": {
+      "sha256": "a99ff69dba294fb236e27cb6175a0a48e7adbec06faed35802f43e839e17647c",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__TOATE__PCA__k3": {
+      "sha256": "7acb3742ef27f5fb0c006d72593d0f6111226d2af99402dccbc27b2dc68aa3f6",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__PCA__k3": {
+      "sha256": "166adc0cfa1b9f9903b658c3d35cfab2e2a67f51e1ceec2a182bc6b756de294f",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__TOATE__PCA__k4": {
+      "sha256": "82c297e182e28340a2009002853e09656624f6949238f89db8b29e79075bac72",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__PCA__k4": {
+      "sha256": "9d3646c4c238897e07d4ca3f89bab63ed7b6ce62290ac40a377f1b61b5ea511c",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__TOATE__PCA__k5": {
+      "sha256": "45370b2295a81fba4b923fbb14d6cdf75bec8da5d2f682ab6523960db8e3e3a9",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__PCA__k5": {
+      "sha256": "cbb365ed5ca000a0ce3a73710ae28e67afe7876d36a71aaca8fe11ae0c8adbce",
+      "shape": [
+        30,
+        5,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__TOATE__PCA__k6": {
+      "sha256": "04471c8c41fb3dcd1520ba8b4ebedc480b16fe6a92d82810606c4ea88ce81f1c",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__PCA__k6": {
+      "sha256": "81fd877d2f73661e27b6a792e733d836a8b9724effbf6dede704f340120a7ff2",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__TOATE__UMAP__11__k2": {
+      "sha256": "a1166227c1ef2379b5666295dd6b988085a365fa5e6c1e40b16a425c92d1c965",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__UMAP__11__k2": {
+      "sha256": "89093e8231c0868b62e105840c85c14675383de4e5bd5aae4e28c1576e74cc10",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__TOATE__UMAP__11__k3": {
+      "sha256": "b11a26538d93b9878485ba02ec94b9031936571f9703590f416cdfab5552023e",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__UMAP__11__k3": {
+      "sha256": "758895406c939f516c04b8cda50bb29b3fdee68ec6543cf9ee862f73bad424d5",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__TOATE__UMAP__11__k4": {
+      "sha256": "ab7d85147b5d614d07e4a7c0494774b7d209f21b84198c90ec96582225add528",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__UMAP__11__k4": {
+      "sha256": "3a6bde822814f6931f7fa808bdad947c9405e8507eb03428c54775dc9959a17e",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__TOATE__UMAP__11__k5": {
+      "sha256": "f4b2b274d61d12986c5a4d4e19237142defa7bb8fed1ef3cda8e576e8f1e77c1",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__UMAP__11__k5": {
+      "sha256": "fe81766740dc25503c5d3eee3b5b09e99910fc36706f1f8eb387f345c9604193",
+      "shape": [
+        30,
+        5,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__TOATE__UMAP__11__k6": {
+      "sha256": "fe4426b0f4ea114da968a6898358cf34f563a55c23084516470e0d75b936762c",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__TOATE__UMAP__11__k6": {
+      "sha256": "bb8eebf7c59f15a39725e9ce4961bc1efbcd465fdc23b5530932f67ca72d97e6",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__1zi__MODIS_NOAA__PCA__k2": {
+      "sha256": "e7253d6bfa2073e330c8071f8b253eaab860c320a88334469129ae80b08c7d87",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__MODIS_NOAA__PCA__k2": {
+      "sha256": "d84a5d7d64b63b29cdce41eafe0ad7b9b06b20abf9049a423d05f61100c06c8c",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__1zi__MODIS_NOAA__UMAP__11__k6": {
+      "sha256": "7d565016f63baea7d7760e9c3896fe44aea494ac651f450a6d3662fd079b707c",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__1zi__MODIS_NOAA__UMAP__11__k6": {
+      "sha256": "0326d56a7615e4d690f8b233b9a5b331185d9d16de23aac1a7adb94130ca3418",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__ERA5__PCA__k3": {
+      "sha256": "d793209072f8164c9b0f805087dc09c7a8e67d9514e15778d9beee89baf4d8c5",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5__PCA__k3": {
+      "sha256": "2d8c21cf06c88d8c5f21045b68ada14a74493f645a807b8a84095a9f35e1f90e",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__ERA5__UMAP__11__k2": {
+      "sha256": "4964c9313a21503216ece6078e8a28c8b340af1b33a3365dfd470511937eade9",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5__UMAP__11__k2": {
+      "sha256": "113e00bdb149eb919b3834992b5e35d6f8249e90fafd957cce742a12396b551e",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__MODIS__PCA__k2": {
+      "sha256": "b5d3e8ace725ce863126b6bdf3e4a0d1d92b58a896ec73eb385a2ccfaaffa484",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__MODIS__PCA__k2": {
+      "sha256": "92f51a180e4b68477c88acc7c0f94c75989d0e4a696a405e48fab13a2c58ac1c",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__MODIS__UMAP__11__k6": {
+      "sha256": "2a9f34c159120fa62976716c89cb8c6d98c611152c27617e1a0d4c8feab2ff0e",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__MODIS__UMAP__11__k6": {
+      "sha256": "fcf4ba43b88ba17e37b351c853eb9e78fb457590b07db5b2d2a96d760a0a03a1",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__NOAA__PCA__k2": {
+      "sha256": "517808a31227897f753da0fc08025afd602c785375ed50618840d73e32ed1986",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__NOAA__PCA__k2": {
+      "sha256": "f73d293b716997c035ef2ce0e425ad745461756df3eb2a9d05f7f94106e1fb07",
+      "shape": [
+        30,
+        2,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__NOAA__UMAP__11__k3": {
+      "sha256": "2d7547a0152c7472c33c51337f3db8965841f35026ac801b4661a7153091f6be",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__NOAA__UMAP__11__k3": {
+      "sha256": "ff7a356f7ec5b11486f9c4e7157e9c7a79c708190d9731c71fac4298f78d93c7",
+      "shape": [
+        30,
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__ERA5_MODIS__PCA__k2": {
+      "sha256": "0afd565627d0c92b61fa8788bf11ebe187105fc4fb6f7bdd52dae83f19d21546",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5_MODIS__PCA__k2": {
+      "sha256": "823b647deb90d9c53dc2455edad0645360bd134e860f7d025db0ca7016898178",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__ERA5_MODIS__UMAP__11__k2": {
+      "sha256": "aaf9076ca9a1849331e9ac0d27c183e1582984708427d66f333fe38e1ecf66f5",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5_MODIS__UMAP__11__k2": {
+      "sha256": "b39e7cc3a0111b32d9956ba07830dea80fb24d0ab5f67c441cecf86a7f3b7276",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__ERA5_NOAA__PCA__k3": {
+      "sha256": "ffa57b32e636cdfcb8b140263369e5a05c553894db170d1ce647800bc3ce073f",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5_NOAA__PCA__k3": {
+      "sha256": "71fe1e58b5593a1ff0a223c19119db38c61aa9bfe81c54f4341824757b12bf17",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__ERA5_NOAA__UMAP__11__k4": {
+      "sha256": "10ef2bfa3562536d126c8f051ab01bb90068b37fef3f7355a235e47e015116bb",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__ERA5_NOAA__UMAP__11__k4": {
+      "sha256": "89aa227a30e2af0f6242588ccc58c933447667e43e29165e1464544830d8b684",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__TOATE__PCA__k2": {
+      "sha256": "5d1bef65c484a0a8bd40e89b7804f97d27d91d314ce189253e471680199b3eb0",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__PCA__k2": {
+      "sha256": "bab46d21c4c3b6ea3860aee981ec1cdd8e66fbe879e8958f926aaeff4eac6487",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__TOATE__PCA__k3": {
+      "sha256": "2a237abc475d0e7c0517cf39393575778d2a2faf8763819da98efb1bb7223a3d",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__PCA__k3": {
+      "sha256": "093f02e1ea2daa29b98b951e912ee8a280c9afa322b64f44c9b3025f39ad192e",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__TOATE__PCA__k4": {
+      "sha256": "b56a3c2d0eea7b7522bc752894635a474313952b33f40a5298b4f4bbb41a8aa8",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__PCA__k4": {
+      "sha256": "247e94f9c47941803ea40603d68a493fb239b638c5ef2df711ebfd187592b090",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__TOATE__PCA__k5": {
+      "sha256": "7817920201a1b9b33d8b293b6abbb38a6f5f6b211cdbfc8904b730c3bbc3be43",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__PCA__k5": {
+      "sha256": "271302ad0a9fcd6576de5f9d279a6bf5d1199b3f9643c4bc92aab00504c0c8d6",
+      "shape": [
+        30,
+        5,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__TOATE__PCA__k6": {
+      "sha256": "538b0f3dd6ce074f0b4a93b84d2f3cd1cb3ce3ff310fc8120f9278f805b6291c",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__PCA__k6": {
+      "sha256": "eca5ab4022cb3f024bfa78dccf334c5b251c29a88d71d8044ca7d0fd8deb364d",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__TOATE__UMAP__11__k2": {
+      "sha256": "bebeff1e44944d1006aa124a2bc4716ce21b188ee96137f7cbb5af2563046e79",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__UMAP__11__k2": {
+      "sha256": "d90e57947f449a519423446880387c4a9a11f03fc636eb73a2db1daf8573139f",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__TOATE__UMAP__11__k3": {
+      "sha256": "2247b5595c60010c18aa5b31e029a05f42a24f96f5dc7418aa1167ed59d877e5",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__UMAP__11__k3": {
+      "sha256": "5ff4421a4162b8cbc4bda2c72323b5f4184fbae8f913ab86ef8dafe4653cd75f",
+      "shape": [
+        30,
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__TOATE__UMAP__11__k4": {
+      "sha256": "7e459156693ad1b1bf4cbbf0b3bc6af0930be127a6e2d9381e663a94643c78c5",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__UMAP__11__k4": {
+      "sha256": "d410d7bd238d7f54dc843cdda3c5110148406b6ea3aff801106a08ea244a97f3",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__TOATE__UMAP__11__k5": {
+      "sha256": "cd3226ace4cffb34cafceae6bf1e042357a85948fbd2d28ee4d549d447065484",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__UMAP__11__k5": {
+      "sha256": "16b53c26c224638796e79a063c2a895d931b49e5d77f885e6f6139832ef8a7ac",
+      "shape": [
+        30,
+        5,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__TOATE__UMAP__11__k6": {
+      "sha256": "7d7c08aa2cbd83b25fdb3425c05de8763935bb533bb6bc845469e096269097bf",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__TOATE__UMAP__11__k6": {
+      "sha256": "995d16553fdb0b78fffce0f7e04f8172811b7567828e70621c967bf0cea96879",
+      "shape": [
+        30,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "bootstrap_labels__7zile__MODIS_NOAA__PCA__k2": {
+      "sha256": "8f52f2e5e635a65d9bd1f9366dd85c2679fc7650229e8e515fcce922ffff48ef",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__MODIS_NOAA__PCA__k2": {
+      "sha256": "f066d59aaf7be2ab646653e8d917536b426b169e734ae071391f84a5374bef1e",
+      "shape": [
+        30,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "bootstrap_labels__7zile__MODIS_NOAA__UMAP__11__k4": {
+      "sha256": "a7d721828de0a53a9f21ecc6fc66053483a03990a1044ed9fdecd7d5c452cf72",
+      "shape": [
+        30,
+        343
+      ],
+      "dtype": "int16"
+    },
+    "bootstrap_centers__7zile__MODIS_NOAA__UMAP__11__k4": {
+      "sha256": "cc8ff5a203bb862d041ef27be36dc53caefdec8e50ebdfa11ae58cd25bde12aa",
+      "shape": [
+        30,
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5__UMAP__11": {
+      "sha256": "f335fbdaa5e2331c7c6ddd08cdab5a969a5dbf43a9a2c14205b13615c7528a9b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5__UMAP__11": {
+      "sha256": "229130c6be76dda1cb864bb347c81ad123ca8d55d2f8bb68f62a338a9f2e8b51",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5__UMAP__22": {
+      "sha256": "318a9d6a26f5f1f9771e33d5eaf0e6b630e10d4b324cda75c4efd770457a2ae0",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5__UMAP__22": {
+      "sha256": "1c65d27ecf19a7887b48ab9fd5d059cafa321924cc8905c585a3449018236888",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5__UMAP__33": {
+      "sha256": "5210da872da50cf923583b72dd39d3902fe39c9c5771cc7d9e89d92bcd9b9b06",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5__UMAP__33": {
+      "sha256": "cb3c173dafef1bc7555ae6d424ae3485932f59728e77affc2b04d0a15de00d28",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5__UMAP__44": {
+      "sha256": "eb6d054f8f2533e892c34c30e450b39c5e853463dc103c62272125f333947876",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5__UMAP__44": {
+      "sha256": "23015a96274efa226aa79143ac454487d50ccd7086d5b694abafb43884c5200b",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5__UMAP__55": {
+      "sha256": "f3966b4329f4a02b2ed94fd96ac0c9a5ec23e5cf98749807305539a7340cf713",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5__UMAP__55": {
+      "sha256": "1d0f1a83bfc6c9a27790da0ab3595ec51bf4dc529069ba2a4cd2d8cbe49ed9f4",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS__UMAP__11": {
+      "sha256": "bee1fdf4a8495cb754a113f8e9490903cb50f13bc224247194fe2ee261779042",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS__UMAP__11": {
+      "sha256": "02964f8be7fffd87b1f724a2e4fad9ba6afa20ee18bfdf95c3cffb9e02cdaca7",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS__UMAP__22": {
+      "sha256": "dbea31275a5e02815a9c1e5352e17f561c14f0040f9ba48ba512ece7e8c6840e",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS__UMAP__22": {
+      "sha256": "15ce17391af5717d23631d3256ae263da1a757478e6391c5a3409e3545e59342",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS__UMAP__33": {
+      "sha256": "7cd6f65282c3bc97f60b67ca787d7cc24b9c7b359b652037346d90d8a0dc053a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS__UMAP__33": {
+      "sha256": "34349ed25486a6682e1cc816d65df75cac9e80da0d09cc94d933daf39150cf5c",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS__UMAP__44": {
+      "sha256": "bb19a6cc80c334276a4663d7d8744e72ad785a77350e749a3523d077a0886e6c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS__UMAP__44": {
+      "sha256": "a7f9bfd3a443dae916311f73e0d5dcc661269df7e0da02b5a328381f749cf8c4",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS__UMAP__55": {
+      "sha256": "27be34e8b5e45b778102f8443c8b35b4caac1f7855eaf2e018c8e81d6756a834",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS__UMAP__55": {
+      "sha256": "7c1fe2280dd6fa5c791e8c6a1059d4efedf017a9d29415c814c9e9c4e23dc7bf",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__NOAA__UMAP__11": {
+      "sha256": "499b751f28b383653f554b1acc1dbc079959f7729efc04c8d09992bc30617fff",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__NOAA__UMAP__11": {
+      "sha256": "1b75879472198d11f20f27192334cac5531957474007eac826b8a03035b97aca",
+      "shape": [
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__NOAA__UMAP__22": {
+      "sha256": "885649bc5c9f064996100384bf0933aee4c256a853fb37690b8d843d57a3e30d",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__NOAA__UMAP__22": {
+      "sha256": "9c45241221579fdb98bb32d82f6901166d9ae2f7c13132c9b6d97a1c5c554db2",
+      "shape": [
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__NOAA__UMAP__33": {
+      "sha256": "482d564fe2c7ef525371b688d19aae1bc367376df3c51f927e4797adf9a831e4",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__NOAA__UMAP__33": {
+      "sha256": "8e43683694261175d0c6081dc18929a6b4535bb0338e7639a26e2e9fd7d8432e",
+      "shape": [
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__NOAA__UMAP__44": {
+      "sha256": "f0a668f1c6e469984377f624aab592c1ab6e48bf68a112e6db4aad0d577805ac",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__NOAA__UMAP__44": {
+      "sha256": "e91e81f669d01c9100e0facb1ecdb3d077b065ff65113a7abb6f2dc271cf7245",
+      "shape": [
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__NOAA__UMAP__55": {
+      "sha256": "c3baf77b4cf46831cbe638e407fd0807e0afbe2fd2c0e064b1013f04d4fb6fdb",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__NOAA__UMAP__55": {
+      "sha256": "ed35b535c9f2ab494cde2dfb0b06b5848cf89368728af0b04005bfd736376dfb",
+      "shape": [
+        2,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_MODIS__UMAP__11": {
+      "sha256": "6b4cb7703c24bc17a7a3336c09f991de974f79d5206b372e338c0dcf4ad074c7",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_MODIS__UMAP__11": {
+      "sha256": "3ce387eeb6ca679538eb08b2f1bd9d2186221f6ac48eb3f7434d5a9ccd811843",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_MODIS__UMAP__22": {
+      "sha256": "d82e4f703d2f81e563cf11659befdbbbc8e7baea8bdbd62a1fe8e9c285e4c66c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_MODIS__UMAP__22": {
+      "sha256": "f14f18c4ed9b9905bc339b391a7955f3efb385e386cfbc52e8cf314b48a616df",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_MODIS__UMAP__33": {
+      "sha256": "b6c7f289bba9dfac6ecbb3ca9a30f0b76b13ae8c014b704655d6704c0d34400b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_MODIS__UMAP__33": {
+      "sha256": "43b1e44e70332afcbd04c98d9ec50e6c4a1a2ee327985f531f087a89dde7ee86",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_MODIS__UMAP__44": {
+      "sha256": "bc89857323f1681ec043d7443520251e9f6274706f7a5c11b61cfad150aba58d",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_MODIS__UMAP__44": {
+      "sha256": "a9a9392d96eb660b7381f6bb2a765b930419e994b759e69e91cbbaa017292581",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_MODIS__UMAP__55": {
+      "sha256": "30b94d53260895bb200ebb971428b70846f043eef0ad5f553be5db3b46cf0e9c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_MODIS__UMAP__55": {
+      "sha256": "2253babed9588adf1a594d937d6c53e4126e3f075cfafea1e210740cc374a328",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_NOAA__UMAP__11": {
+      "sha256": "e69d6624232c52525242f34a8cab506b193f3dc0e434afc4d7bd19d45eb97f53",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_NOAA__UMAP__11": {
+      "sha256": "edc3198dde5a5eedd45a9a852da63323f4c834b7b6abc640cf7d154fdc6be71d",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_NOAA__UMAP__22": {
+      "sha256": "0f709adbf4597bedc131d86b4402fc9f0e8d21e8022324c21a642cc497abc8af",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_NOAA__UMAP__22": {
+      "sha256": "6d07c9613b3d16683868776d5aeea893a65abc4f0369c1a93ccfd2dbc2dfe33b",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_NOAA__UMAP__33": {
+      "sha256": "f06dc173afadeb0b8a006f6a5c45d64331b461c1367aeefa5339b2db99be16e8",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_NOAA__UMAP__33": {
+      "sha256": "dce7a7230f02564561ae07d9414168b41060c3298ee2ac4833101cd4bea0570b",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_NOAA__UMAP__44": {
+      "sha256": "b710b00c122558b6115a5398dd63f68fd229df2c7766130562c8c58de6cc4948",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_NOAA__UMAP__44": {
+      "sha256": "83c5a3cca292e5f915144420b544dd4003ece4f4c0fee3130d45113f3ab74a06",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__ERA5_NOAA__UMAP__55": {
+      "sha256": "2bf9ab26808fab011e95bb79bb07464c2bff7e87fb0a971ddda3192672cf8091",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__ERA5_NOAA__UMAP__55": {
+      "sha256": "771a87b54bd8e9adbc803f3dc0314695db874f60f09237a7133509f923dccb48",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__TOATE__UMAP__11": {
+      "sha256": "c14d967485fe3d91eae48f8062c515a3cca0f9465aeb6040dd7db166c600c833",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__TOATE__UMAP__11": {
+      "sha256": "31b7cff1300d022fd443e21efdd1cd906328f909f14dacfd0b774ae5f5f3e643",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__TOATE__UMAP__22": {
+      "sha256": "8bfde1d9fecd5d5eee15326068469d3509d80d6f486d20b2b4f1160134050754",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__TOATE__UMAP__22": {
+      "sha256": "78cbec839f619774ce794a696358e33e6706ef4b395101a0d78186e8cfcba2d8",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__TOATE__UMAP__33": {
+      "sha256": "3b4907c49952858f0175020cf1858952428903eb00611b4d782e1b146f37103a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__TOATE__UMAP__33": {
+      "sha256": "5ecba6c3717775193aed09b1ca8c8922c24f12b74b09a9e8150f6b04ffb071ab",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__TOATE__UMAP__44": {
+      "sha256": "733c6f5a1ca845a0cb0e717e270fdae5d1cc4caf91ce11ad1f3524a2ab3a379a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__TOATE__UMAP__44": {
+      "sha256": "74282796e3d1397844704bdf3f4b8511afcd54bbb488beab7d9a257d602ef942",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__TOATE__UMAP__55": {
+      "sha256": "51904a6efffe2305d7d6b87af9a6885ea75bc25709762d294d5fa2a5e43573de",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__TOATE__UMAP__55": {
+      "sha256": "8215a820f3e1776287ed76ce84a7020629f4491d69fe8b9d8dc0d587125e3550",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS_NOAA__UMAP__11": {
+      "sha256": "4decbe2f658c02fe3901c26873da55f6c01a2da1b1a7d3a7f22ce6af6bf0b54a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS_NOAA__UMAP__11": {
+      "sha256": "16c6410317e06e4d33579a560693321b58346ed73ed0fe290a7d34be940d7006",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS_NOAA__UMAP__22": {
+      "sha256": "60c7fd22457860869cd10e69083f0a53063e3eb20010e7da727297decc0a68b2",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS_NOAA__UMAP__22": {
+      "sha256": "0d4f00f6a0cc52015e33aad23a85b550ecac14672fe653dfb0402879e504b395",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS_NOAA__UMAP__33": {
+      "sha256": "f4d8b0c19e8380d48925f4bb032a59bdbb843c64603b0b90b084d6949c41c7c4",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS_NOAA__UMAP__33": {
+      "sha256": "458f17b6ed3aea4fc75bf06ee4e8dc6d2aafd895a137c4025fa809e6147d896f",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS_NOAA__UMAP__44": {
+      "sha256": "5b498a5d6b1db1ef72295108af8d11f9fb2ea12fde7138be3a9323e8e77b52e7",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS_NOAA__UMAP__44": {
+      "sha256": "c6a93c40653e675b73f787d3fa75b7679080a298887c5805e1d7b6f86a2874b9",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__1zi__MODIS_NOAA__UMAP__55": {
+      "sha256": "28fbf33721faa7b42bd3ac83a58d32b77007820198a5a42a05fd5e4fb4f0e8ea",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__1zi__MODIS_NOAA__UMAP__55": {
+      "sha256": "1479698d390d6c5da6d0030366816eed32ca19bd383ada808e946587500509c2",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5__UMAP__11": {
+      "sha256": "2d932d1a1cdb622dcaf64a97704e2deafc846918c718e17d85017abffa51c7b4",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5__UMAP__11": {
+      "sha256": "27c1704bf0d33b483ace58adea227f5c6f3b6e0f997f89493ae1edf8277c0cb4",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5__UMAP__22": {
+      "sha256": "2245968d74e9857f09bca761d9bdb0492caacea4835a29a72e2b9337875918b5",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5__UMAP__22": {
+      "sha256": "69f2fb5d9d9e50d9aae28090e4e9a6e9a2e0298800f8fd81fad506bedf787f97",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5__UMAP__33": {
+      "sha256": "c787f1b0310418adfadf5fcbbd8c17ee80c6003875bfb0d210ea7a477be89d54",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5__UMAP__33": {
+      "sha256": "834188253036749d32d3cb750c7601a5f9eabcaed3af3bd0a033354831962044",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5__UMAP__44": {
+      "sha256": "a02284d6af25012fd3b4f13d016c40a4ef7eba1026fef302d63e79d644d13fc2",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5__UMAP__44": {
+      "sha256": "7e3d18d916d9e7bbabd267828c105e496af09b7063163a2165a0de55c19192b7",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5__UMAP__55": {
+      "sha256": "893657ea36e1426093fee4fa7076dcd61996f7df2f6e27f5d5d01acb5a83185d",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5__UMAP__55": {
+      "sha256": "a71128b0cc5e0b6802b78c09162fdca9268a5b7db35ba4da9522e95d20086805",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS__UMAP__11": {
+      "sha256": "9cc504d23185d7bf6033307b241e538100cc40e6c87176ffa635a8dffbf756c1",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS__UMAP__11": {
+      "sha256": "bd6c5b827f1fd3c5e476f351cf2b0ae1e8591950cc6164b80b1e2cf2d1229bc2",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS__UMAP__22": {
+      "sha256": "2e89f658d35fe4b1ee7d54b5706430c3f0ccfc26f226ac558cdda5165c25011d",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS__UMAP__22": {
+      "sha256": "105912c88a9d46e3f67c205a14f563ff673d046a5baf8d3632a085d1b5c41ff0",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS__UMAP__33": {
+      "sha256": "e87e4897fa319d3e30ea9951a77f5d75703db3c5b0fecf2eaf0c0edfa99eeaa2",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS__UMAP__33": {
+      "sha256": "11b35703c4160b57c19f4aa2096a3bec423c4f19c5a735258cb0bfb410e485ff",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS__UMAP__44": {
+      "sha256": "3f9977f84a68761fc3e1255dec5474c19ef82483d83ba90807a85bb37808f60f",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS__UMAP__44": {
+      "sha256": "11bcd1c916ef3edb54214fef727e84bc39df62f42e2413022be60d08b3a0f756",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS__UMAP__55": {
+      "sha256": "7fab81366e2be3d3a9d28327eb0ca41426c7a0340242254a183001a52df6e91a",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS__UMAP__55": {
+      "sha256": "136b672dea9923dc2ab4feef1619beeac1c709807819e4a0c1666086024d26ae",
+      "shape": [
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__NOAA__UMAP__11": {
+      "sha256": "0ec75397f4789ef613f2462bd61a1320622eec62dd4ff02f2aa632704e9e6c21",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__NOAA__UMAP__11": {
+      "sha256": "580bd4d72f005e59611e22a0511aea0670d807b4a8ea4f155d6af39c4ca63015",
+      "shape": [
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__NOAA__UMAP__22": {
+      "sha256": "236319be74eafff83d62323177da8ead3d8dad728306ffa5bc5c03886c4e6860",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__NOAA__UMAP__22": {
+      "sha256": "59faa9ffbaf56e3991a95c781e77d5d250e9209793a5448214ca4622a8c0393e",
+      "shape": [
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__NOAA__UMAP__33": {
+      "sha256": "ca21bfc9230c2deffd13eb3ec573b1eb7cb3e912ba20340fac10a0d57af32768",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__NOAA__UMAP__33": {
+      "sha256": "ab578739f5af24297aaed6ee62abd7fc9ef384b1ae92ab199a4d8be9d4608dab",
+      "shape": [
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__NOAA__UMAP__44": {
+      "sha256": "0f93c3cd4f6abf649e2407d184a298fa911fb2329b80d8948cf8c6ff78f26243",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__NOAA__UMAP__44": {
+      "sha256": "a83407de193eba165b17da23c6e827f34249841cd7f46151910e8191104b7617",
+      "shape": [
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__NOAA__UMAP__55": {
+      "sha256": "4e47f0cec029a49c69edaeba647134380f072abf645ac6bcd8c51217160e72df",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__NOAA__UMAP__55": {
+      "sha256": "ffce197601d3322a9924afc0c02f830cd01edd5dac16898f96fc5f1a843360e6",
+      "shape": [
+        3,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_MODIS__UMAP__11": {
+      "sha256": "59a11b936c2fef221c5778d61b8b56682c22e795cbd7d9ea3125863c7df73768",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_MODIS__UMAP__11": {
+      "sha256": "9c2a24ab9d443bf917629bc8a5bb2f7819f86c642be7de1bfab956723950aae1",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_MODIS__UMAP__22": {
+      "sha256": "a527782aad59424fb922b14aeb0fa903083f6a45b16bd92c335c069eb05a6f82",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_MODIS__UMAP__22": {
+      "sha256": "2af2a17f674c5b905c5b7c4090decd6b4b85f4055865d0e4833b68fbd7704268",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_MODIS__UMAP__33": {
+      "sha256": "890a1a132b09ed15167b08aa594a9ec6e3566bc2cbb9e4498a4e4e2949e1df2e",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_MODIS__UMAP__33": {
+      "sha256": "20e885a2805e8f6948991f7cd543cc7007f55632e645c29a8f4b1010c6908516",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_MODIS__UMAP__44": {
+      "sha256": "5218734aa480b96bdd37570044485d4367052c3598ccc54953f0dc750eccb9a6",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_MODIS__UMAP__44": {
+      "sha256": "7ee369bf0a7811e52c7d65b7b0bbed6127f85320c2357b3a03f93c1193f8ed8d",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_MODIS__UMAP__55": {
+      "sha256": "186508c985abd547efdddf82d8425f4bca628e315080e096cc8485ea3bd93aa0",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_MODIS__UMAP__55": {
+      "sha256": "f0a5acf1f4d769a12aa5e0fdcf7f446fc9441376132a1411e89f5940a1f4d624",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_NOAA__UMAP__11": {
+      "sha256": "23e96cc57de36560a7a8a784751d7d368a1cae49511d716acfa401e1a2e833e9",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_NOAA__UMAP__11": {
+      "sha256": "38da0769625ea4bb9b587416ae5b5cdff52ecce7e47d7f7bca8b5b7407bf6940",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_NOAA__UMAP__22": {
+      "sha256": "0b2f4b9baa1202525e14fbe8c854d0aa397b8021747bf5ee3d26defbc30bc95d",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_NOAA__UMAP__22": {
+      "sha256": "e33e9896a97f06a2b50b3f5239c112954004662bbb099a3b17180f74a82f7c5f",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_NOAA__UMAP__33": {
+      "sha256": "3c9849ad4d03395a506af10a10cb9acb9aa21b9e8744ee50a357feac6c79cfab",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_NOAA__UMAP__33": {
+      "sha256": "30b1e3502ccc89c5dcf2820a526115c3eac1434406061e5d91566c9b46ab1afb",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_NOAA__UMAP__44": {
+      "sha256": "1ddc27049d639445dc88c67620d8c1e349697e4fe803f22a0fa8c9507aa450c5",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_NOAA__UMAP__44": {
+      "sha256": "91ff4f965968b40e32c67dba8f9da1ed7766f929f4e860e78069643f33ebd0d2",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__ERA5_NOAA__UMAP__55": {
+      "sha256": "35d3a5c1baae77a4647cd497bdeedc15b8841fa3334fa514fe24fbe7e02a3a89",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__ERA5_NOAA__UMAP__55": {
+      "sha256": "bd0905e798b6c317c90a4721079ba58c8dd3e64222dc4077dbaa6dd44863e0ad",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__TOATE__UMAP__11": {
+      "sha256": "d76cdc9a1772781975f4813263de46ea2edb96e65146cdb59e30720347471f4c",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__TOATE__UMAP__11": {
+      "sha256": "4460ba8d529c292efeafff5e6aa15dedfd7c01dbf0214b33e8d0d42ba9b08329",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__TOATE__UMAP__22": {
+      "sha256": "4ffe313553ff8a4818321f36cc1c701e1f0805b8d8c527c74bb3c2e755bbf615",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__TOATE__UMAP__22": {
+      "sha256": "5a3773da5398e0ce98847af365b56fb174957310b5f373ff0c074246a43ead6a",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__TOATE__UMAP__33": {
+      "sha256": "9ebbcb9249a83c6bc7cbcdeff9548a4d4fc54cd5c6fa19593fa55009f887d4cb",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__TOATE__UMAP__33": {
+      "sha256": "e8d11cb6b7769e7d6dc8047a2d9792122a424d055c0ea5106e678d25214fc687",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__TOATE__UMAP__44": {
+      "sha256": "91ac85f6d932174fd245f45470a425c4e1b2e5f136aa093294986c80d7e613a8",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__TOATE__UMAP__44": {
+      "sha256": "7191cdc1844699a56196804912383caa4faad1fb9c335c71cf76124c1906f007",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__TOATE__UMAP__55": {
+      "sha256": "03991d52857d07a56faf98b345aa2bdfb827187ad769d279ea2ba81db91fcf54",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__TOATE__UMAP__55": {
+      "sha256": "7ef7fe8cd4e1024f58a9c5253d5c826589c66cefecec3f0b39eb51146a06fcb1",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS_NOAA__UMAP__11": {
+      "sha256": "7e38baf846b12faead2b7c8f1c5fdba801d615e13816727d990a28faa0c4ee29",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS_NOAA__UMAP__11": {
+      "sha256": "0fd14cb8d3f60125610c8e9633f2ef300da5f15b9e30719ff06b484e7b003411",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS_NOAA__UMAP__22": {
+      "sha256": "891338b2fea1c6e53a9190a0a52b3e63d9d192f2f0eab2f85d668bb7aa858f87",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS_NOAA__UMAP__22": {
+      "sha256": "3d8504f29d817ccd8241aa264ff26dbba31fdde91e94888e91f22ae7276a506d",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS_NOAA__UMAP__33": {
+      "sha256": "24cf235f85bb8c1b32c6a8a9928fd7645be6243a48e1444b266debed723f5bcd",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS_NOAA__UMAP__33": {
+      "sha256": "b8ba490f2ffb78788fb419ae486edf0350a123f5724bb783f4271460ddf2e4b5",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS_NOAA__UMAP__44": {
+      "sha256": "094066b460bc70e820cf284e7a4f446b08f6a67afea9e74d25544dcb5acee73b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS_NOAA__UMAP__44": {
+      "sha256": "7ed2ef43515f1251a341362595dfc7c99d75f1e70235c37dd4eb88d000af9e05",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "seed_labels__7zile__MODIS_NOAA__UMAP__55": {
+      "sha256": "1202bee051e2249e8bdca511f9263258c465b0ff6fcbd36199ced40139b6672b",
+      "shape": [
+        1726
+      ],
+      "dtype": "int32"
+    },
+    "seed_centers__7zile__MODIS_NOAA__UMAP__55": {
+      "sha256": "0bbc1818d6bd12b7bd64e4535dc6e38e437a945dd97add8d2ffd981ce9eafd8d",
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "float32"
+    }
+  },
+  "stage1_summary": {
+    "columns": [
+      "case",
+      "window",
+      "group",
+      "representation",
+      "umap_seed",
+      "selected_k",
+      "dimensions",
+      "train_cluster_sizes",
+      "train_unique_original_rows",
+      "train_anomalies_n",
+      "train_anomalies_pct",
+      "train_season_nmi",
+      "validation_cluster_sizes",
+      "validation_unique_original_rows",
+      "validation_anomalies_n",
+      "validation_anomalies_pct",
+      "validation_season_nmi",
+      "validation_silhouette",
+      "validation_silhouette_unique",
+      "validation_silhouette_original_group",
+      "validation_silhouette_common14",
+      "test_cluster_sizes",
+      "test_unique_original_rows",
+      "test_anomalies_n",
+      "test_anomalies_pct",
+      "test_season_nmi",
+      "test_silhouette",
+      "test_silhouette_unique",
+      "test_silhouette_original_group",
+      "test_silhouette_common14"
+    ],
+    "sort_by": [
+      "case"
+    ],
+    "sha256": "3dbce18df0b3280c278dafe103e035b447bd38b5f5197df8fdd1c9cb8e8a4456"
+  },
+  "stage1_grid": {
+    "columns": [
+      "case",
+      "window",
+      "group",
+      "representation",
+      "umap_seed",
+      "k",
+      "selection_eligible",
+      "validation_silhouette",
+      "selected",
+      "train_silhouette",
+      "train_silhouette_unique",
+      "train_silhouette_status",
+      "train_unique_metric_status",
+      "train_duplicate_label_conflicts",
+      "train_n_observations",
+      "train_n_unique_coordinates",
+      "train_realized_clusters",
+      "train_empty_clusters",
+      "train_singleton_clusters",
+      "train_min_cluster_n",
+      "train_cluster_sizes",
+      "validation_silhouette_unique",
+      "validation_silhouette_status",
+      "validation_unique_metric_status",
+      "validation_duplicate_label_conflicts",
+      "validation_n_observations",
+      "validation_n_unique_coordinates",
+      "validation_realized_clusters",
+      "validation_empty_clusters",
+      "validation_singleton_clusters",
+      "validation_min_cluster_n",
+      "validation_cluster_sizes"
+    ],
+    "sort_by": [
+      "case",
+      "k"
+    ],
+    "sha256": "a3ca13fc9ec0fee947bccaae7db26da555ef12dc66de60a98ec5be3b66efd1dc"
+  },
+  "render_environment": {
+    "matplotlib": "3.9.2",
+    "freetype": "2.12.1",
+    "freetype_build": "system",
+    "pillow": "10.4.0",
+    "backend": "agg",
+    "font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "font_family": [
+      "sans-serif"
+    ],
+    "text_hinting": "force_autohint",
+    "text_antialiased": true
+  }
+}
