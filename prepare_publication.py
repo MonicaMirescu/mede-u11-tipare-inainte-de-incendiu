@@ -49,8 +49,8 @@ def write_manifest(root, project):
     published = sorted(n for n in original["generated_files"] if not n.endswith(".png") or n in ESSENTIAL_FIGURES)
     omitted = sorted(set(original["generated_files"])-set(published))
     sources = sorted(set(original["source_sha256"]) | {
-        "prepare_publication.py", "README.md", ".gitignore", "AGENTS.md", "compare_pipeline.py",
-        "docs/CP2_CERINTE.md", "docs/METODOLOGIE_CORECTII.md", "docs/PREDARE_GITHUB.md",
+        "prepare_publication.py", "README.md", ".gitignore", "compare_pipeline.py",
+        "docs/METODOLOGIE_CORECTII.md",
         "metadata/README.md", "metadata/modis_composite_periods.json"})
     manifest = {
         "purpose": "Selecție GitHub a rezultatelor validate; fără schimbări metodologice sau numerice",

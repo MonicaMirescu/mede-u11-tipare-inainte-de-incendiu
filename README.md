@@ -20,7 +20,7 @@ python -X utf8 -B -m unittest discover -s tests -v
 python -X utf8 -B prepare_publication.py
 ```
 
-Inventarul exact și hash-urile sunt în [publicatie_CP2.json](outputs/CP2/publicatie_CP2.json). [Ghidul de predare](docs/PREDARE_GITHUB.md) explică selecția, diferența dintre verificarea pachetului și reproducerea integrală, precum și fișierele păstrate exclusiv local. ZIP-urile și NetCDF-urile originale nu sunt publicate.
+Inventarul exact și hash-urile sunt în [publicatie_CP2.json](outputs/CP2/publicatie_CP2.json). Verificarea pachetului controlează selecția publicată, fără arhivele originale și fără regenerarea celor 24 de PNG-uri excluse; reproducerea integrală folosește comenzile de mai jos. ZIP-urile și NetCDF-urile originale nu sunt publicate.
 
 Rezultatul principal este **X = 1.827 zile × 12 predictori fizici**; exportul are 54 coloane cu tot cu date/indicatori. Lipsurile predictorilor sunt 0,055% ERA5, 0,164% NDVI și 0,876% LST. Sunt păstrate explicit, fără imputare. [Heatmap principal](outputs/CP2/grafice/corelatii_spearman.png), [distribuții](outputs/CP2/grafice/X_principal_predictori_histograme_01.png), [aliniere](outputs/CP2/grafice/aliniere_surse.png), [preview X](outputs/CP2/grafice/preview_matrice_X.png).
 
